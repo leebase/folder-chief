@@ -18,7 +18,8 @@ The manual describes what is *possible* across supported harnesses. This file re
 | Google Drive | not configured | no grant | — | — | — |
 | notifications | not configured | no grant | — | — | — |
 | scheduled runs | not configured | no grant (Tier 2 only) | — | — | — |
-| semantic memory index (sqlite-mem) | not probed | local index: brain/.sqlite-mem.db | — | — | — |
+| product index integrity (sqlite-mem) | not probed | shipped product index | — | — | — |
+| owner semantic recall (sqlite-mem) | not probed | local owner index: brain/.sqlite-mem.db | — | — | — |
 
 ## Status definitions
 
@@ -62,10 +63,12 @@ When the owner asks to verify capabilities or on initial setup when requested, r
 - **Verify**: Tools are listed and respond to benign list/search calls.
 - **Record**: If not configured or no credentials present, keep as `not configured`. When configured by owner, follow the grant procedure below.
 
-### 7. Semantic memory index probe (sqlite-mem)
-- **Check**: Run `./bin/sqlite-mem --version`.
-- **Verify**: Output returns binary version without error, verifying the standalone local binary is present and executable.
-- **Record**: Set status to `active` (or `not configured` if binary is absent), scope to `local index: brain/.sqlite-mem.db`, record date and harness name.
+### 7. Semantic recall probes (sqlite-mem)
+- **Shared setup**: In Claude Code, invoke the project `/sqlite-mem` skill before local recall commands. Run `bash scripts/setup-sqlite-mem.sh` for its functional semantic probe. A binary version alone does not establish either index status.
+- **Product check**: Run `python3 scripts/verify-product-index.py` and `python3 scripts/folder-recall.py info product` before marking product index integrity active. For a product recall claim, also run `python3 scripts/folder-recall.py ask product --query "<question>"`, open the cited Markdown, and verify its `source_hash` against the local file bytes.
+- **Owner check**: Finalise the authoritative Markdown and calculate its SHA-256 before the first save. Save a summary sourced to that Markdown with `python3 scripts/folder-recall.py save --content "<summary>" --source "<source path>" --meta kind=decision --meta status=draft --meta source_hash=<actual-sha256>`, run `python3 scripts/folder-recall.py info owner`, and run `python3 scripts/folder-recall.py ask owner --query "<related question in different words>"`. Match status to the authoritative source: draft by default; current only for explicit sourced owner adoption. Open the cited Markdown, compare its retrieved `source_hash` to the local SHA-256, and check its meaning.
+- **Owner first-save procedure**: Finalise the authoritative Markdown before calculating its hash and making the first save. Calculate SHA-256 over the final source bytes with `python3 -c 'import hashlib, pathlib, sys; print(hashlib.sha256(pathlib.Path(sys.argv[1]).read_bytes()).hexdigest())' "<source path>"`; replace `<source path>` with the exact saved source path and `<actual-sha256>` with the printed digest. Hashing remains subject to ordinary harness approvals; the recall skill grants no general Python command access. Supply the hash explicitly; do not rely on binary auto-population. Do not re-save the same content to update metadata (deduplication ignores metadata), alter summary content solely to defeat deduplication, or rewrite the source after indexing. Actual later changes require a fresh dated record with a prior link and preserved history, then its own hash-bearing first save.
+- **Record**: Mark product index integrity and owner recall `active` separately only after their respective checks succeed; record date, harness, and evidence for each. On failure, record the affected scope as inactive with the failed command and exact retry. A failure in one scope does not determine the other scope's status.
 
 ## Grant and revocation rules
 
@@ -74,7 +77,7 @@ When the owner asks to verify capabilities or on initial setup when requested, r
 3. **Drafts stay in-folder**: Even when email or notification reads are granted, the Chief composes drafts only inside this folder. Creating a remote draft or dispatching externally is reserved for the human owner in their own tool.
 4. **Immediate status change on failure**: If an active capability fails during use, immediately update its status in the registry table to `degraded / failed` instead of retrying blindly.
 5. **Logged grant stanzas**: When a capability is granted or revoked, append a dated stanza below.
-6. **Local tool boundaries**: Offline local tools like `sqlite-mem` require no external credentials or network grants. They transition from `not probed` to `active` upon successful verification via their hand-run probe procedure, bounded strictly to in-folder paths (e.g. `brain/.sqlite-mem.db`).
+6. **Local tool boundaries**: Offline local tools like `sqlite-mem` require no external credentials or network grants. Product index integrity and owner recall transition from `not probed` to `active` only after their respective hand-run probes succeed, bounded strictly to in-folder paths (e.g. `brain/.sqlite-mem.db`).
 
 ## Grant stanza template
 

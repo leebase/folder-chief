@@ -6,7 +6,7 @@ remote repository topology, moving/relocating installations, and recovering stat
 ## The Git-Native Upgrade Model
 
 Folder Chief is distributed via Git. Because your folder retains a Git connection to the upstream
-product repository, updates are applied using standard Git pull operations without proprietary daemons.
+product repository, updates are applied using reviewed Git fast-forward merges without proprietary daemons.
 
 ### 1. Cloning Upstream
 To install Folder Chief, clone directly from the product repository:
@@ -15,40 +15,123 @@ git clone https://github.com/leebase/folder-chief.git folder-chief
 cd folder-chief
 ```
 
-### 2. Pulling Upstream Updates
-When upstream changes are available, pull them cleanly after review:
+### Legacy installations: migrate into a new folder
+
+Older Git installs can contain tracked `brain/me.md.bak`. The current product removes that tracked file; a fast-forward would delete it even though the new ignore rules cover backups. This incoming owner-path deletion triggers the refusal below. Do not pull or merge it into your owner installation.
+
+1. Close every writer and make an independent full-folder backup, including hidden files and SQLite sidecars. Verify that backup against the closed original using the backup guide. Leave the original installation unchanged for rollback.
+2. Clone the reviewed current product or extract its complete source ZIP into a new physical folder. Review the acquired product. Do not copy the old `.git`, product files, scripts, or product index over it.
+3. Inventory the protected owner paths in the verified backup: `brain/` including `me.md.bak` and hidden DB/sidecars, `journal/`, `team/`, `chief/learned/`, `chief/capabilities.md`, and `chief/installed.md`. Preserve and resolve any destination collisions before copying; never blindly Replace, Merge, or overlay the installation. Copy only this owner state, keeping the new product index and matching manifest.
+4. With both folders still closed, run from the NEW folder, using its shipped tool and working Python 3 interpreter:
+   ```bash
+   python3 scripts/check-owner-data.py --compare "/path/to/closed-original-or-verified-backup"
+   ```
+   Exit 0 establishes equal protected owner bytes; exit 1 means differences and exit 2 means unsafe/inaccessible/error. Stop on either failure and preserve both copies. The restored backup remains ignored, not tracked or published.
+5. Continue at “Verify before reopening” below in the NEW folder. Do not perform the old-folder merge. Retain the closed original and independent backup until verification and owner review are complete.
+
+### 2. Owner-run Git update
+Close the interactive harness and every writer to this installation first. The owner makes
+an independent, verified full-folder backup outside the installation, including hidden files
+and SQLite sidecars, following [Backup, Move, and Recover](backup-move-recover.md).
+Chief may explain local evidence; the owner performs fetch, merge and external backup operations.
+From the installation root, verify the closed complete-folder copy, including hidden and product files:
+For `python3` examples, follow root `AGENTS.md`: probe `python3` then `python` for Python 3,
+require `os.name == "nt"` on native Windows, and use the first working interpreter.
 ```bash
-# If your default remote is origin:
-git pull origin main
-
-# Or if you configured an upstream remote:
-git pull upstream main
+python3 scripts/check-owner-data.py --compare "../Folder Chief backup 2026-09-30" --all
 ```
-Under Folder Chief's current owner-state topology, substantive runtime owner files in `brain/`,
-`journal/`, `team/`, and `chief/learned/`, plus `chief/capabilities.md` and
-`chief/installed.md`, are gitignored by the product repository. They are therefore not part of
-ordinary upstream diffs. This sharply reduces owner-data conflicts, but it is not a substitute for
-a backup or diff review: local edits to tracked product files can conflict, and a future upstream
-path-topology change must be inspected before pulling.
+This example assumes the backup is the named sibling; use the chosen physical backup path otherwise.
+Exit 0 means equal; 1 means differences; 2 means unsafe/inaccessible/error. Stop on 1 or 2.
 
-### 3. Understanding Product Updates vs Personal Memory Backup
-- **Product updates:** `git pull` pulls changes to manuals (`chief/manual/`), templates (`chief/templates/`), and contracts (`AGENTS.md`).
-- **Personal memory backup:** Because owner runtime paths are gitignored, running `git push` on the product repository **does not back them up**. See [Backup, Move, and Recover](backup-move-recover.md); a complete folder copy is the full-fidelity option, while a dedicated private `brain/` vault covers notes only.
+From the installation directory, run these read-only checks before fetching:
+```bash
+git status --short --untracked-files=all
+git diff
+git diff --cached
+git ls-files -- brain journal team chief/learned chief/capabilities.md chief/installed.md
+git remote -v
+```
+Inspect tracked product customizations as well as owner files. If the tree is dirty, stop and
+preserve customizations separately; do not force, reset, clean or silently discard them.
+Tracked `.gitkeep` placeholders are expected; substantive owner content must not be tracked.
+Choose the intended remote (`origin` below; substitute `upstream` consistently if configured):
+Run in Bash; stop on every failed command or rejected review. Record both full commit IDs.
+```bash
+preupdate_head=$(git rev-parse --verify 'HEAD^{commit}') || exit 1
+git fetch origin || exit 1
+reviewed_commit=$(git rev-parse --verify 'origin/main^{commit}') || exit 1
+readonly preupdate_head reviewed_commit
+printf 'Pre-update HEAD: %s\nReviewed target: %s\n' "$preupdate_head" "$reviewed_commit" || exit 1
+git diff --name-status "$preupdate_head" "$reviewed_commit" || exit 1
+git diff "$preupdate_head" "$reviewed_commit" || exit 1
+git diff "$preupdate_head" "$reviewed_commit" -- .gitignore brain journal team chief/learned chief/capabilities.md chief/installed.md || exit 1
+git ls-tree -r --name-only "$reviewed_commit" -- brain journal team chief/learned chief/capabilities.md chief/installed.md || exit 1
+git merge-base --is-ancestor "$preupdate_head" "$reviewed_commit" || exit 1
+```
+Inspect all incoming changes and tracking/ignore changes. Refuse incoming owner-path changes,
+including placeholder changes, new tracking of owner files or weakened ignore protection.
+A nonzero ancestry check, divergence or conflict means stop and retain the backup; do not
+force or resolve by deleting local work. When these checks pass:
+```bash
+test "$(git rev-parse --verify 'HEAD^{commit}')" = "$preupdate_head" || exit 1
+git merge --ff-only "$reviewed_commit" || exit 1
+```
+Do not fetch again during this update. Later remote changes wait until the next fetch and review;
+the local merge applies only the immutable full commit ID reviewed above.
+
+### 3. Verify before reopening
+Product updates include scripts, skills, shims, templates, manuals, `chief/knowledge/` product
+index and its manifest: use one complete matching commit, never a partial product overlay.
+Immediately after merge, **before** any new verification journal/log entries, run the
+[shipped byte comparison tool](../../scripts/check-owner-data.py) from the installation root:
+```bash
+python3 scripts/check-owner-data.py --compare "../Folder Chief backup 2026-09-30"
+```
+Without `--all`, it compares fixed protected owner paths, including hidden DB/sidecars,
+practices and backups, allowing new product files to differ. Owner bytes must be unchanged.
+Stop on exit 1 (differences) or 2 (unsafe/inaccessible/error); only 0 means equal.
+POSIX retains `O_NOFOLLOW`/`O_NONBLOCK`; native Windows Python 3 uses `O_BINARY` to read
+exact bytes and rejects reparse points, including junctions, cloud placeholders and ancestors.
+Symlinks and special files are refused; native Windows closed-byte and junction comparisons
+passed. Use only approved physical normal roots and file copies with all writers closed;
+the tool is not a security sandbox. Never weaken checks; no third-party comparison tool is needed.
+These are ordinary owner-selected reads; Chief makes no outside writes. If Chief executes
+them, filenames may enter a provider call; output is metadata only, never note contents.
+Then, from the updated folder, the owner runs:
+```bash
+python3 scripts/verify-product-index.py
+bash scripts/setup-sqlite-mem.sh
+python3 scripts/folder-recall.py info product
+python3 scripts/folder-recall.py info owner
+```
+Setup must pass its functional probe using disposable databases, not mutate the owner DB.
+Do not save, replay or rebuild owner recall as an update check. Recompare owner bytes after
+checks; exclude only explicitly recorded new verification log/journal entries, preserving and
+comparing their pre-entry versions too. Unexplained changes mean stop and preserve both copies.
+Failed verification or stale hashes leave the affected recall scope inactive; retain the exact
+failed command for retry. Successful `info` alone does not establish source-validated semantic
+recall: inspect relied-on Markdown and matching hashes before marking it active.
+
+Product Git push does **not** back up ignored personal memory. Preserve the backup and
+pre-update commit identifier until verification and owner review are complete.
 
 ---
 
 ## Clone vs Fork vs ZIP
 
 - **Clone (Recommended):** `git clone https://github.com/leebase/folder-chief.git`. Retains git history
-  and enables simple one-command upgrades via `git pull`.
+  and enables reviewed fast-forward upgrades using the procedure above.
 - **Fork:** Forking directly on GitHub creates a repository in your GitHub account. Note that GitHub forks
   of public repositories default to public visibility, and forks only track the product files (since personal
   memory remains gitignored). A standard clone is recommended.
-- **Download ZIP:** Extracting a ZIP archive provides an inert local folder without Git history. Note that
-  ZIP installations cannot use `git pull` for updates; upgrades require manually downloading the new ZIP
-  and copying updated `chief/manual/`, `chief/templates/`, and root shims over your folder while preserving
-  `brain/`, `journal/`, `team/`, `chief/learned/`, `chief/capabilities.md`, and
-  `chief/installed.md`.
+- **Download ZIP:** ZIP installations have no Git update history. Download the chosen complete
+  distribution and extract it to a **new sibling folder**, never over the existing installation.
+  Follow the side-by-side owner-state copy in [Backup, Move, and Recover](backup-move-recover.md).
+  Do not manually overwrite selected manuals, templates, scripts, skills or product indexes.
+
+Public `main` supplies only what is actually published there, not a future unreleased candidate.
+A `1.0.0` baseline plus an **Unreleased** changelog is not evidence of a published release tag.
+Choose and record the actual commit/archive provenance; never invent a version or tag.
 
 ---
 
@@ -60,6 +143,7 @@ Folder Chief maintains strict physical decoupling between product machinery and 
 These files contain upstream product logic and documentation:
 - `chief/manual/` — Product documentation and self-knowledge manuals.
 - `chief/templates/` — Standard templates (e.g. `folder-agent/`) and runtime scaffolds (`chief/templates/scaffolds/`).
+- `scripts/`, shipped skills and `chief/knowledge/` — Matching recall tooling, product index and manifest.
 - `chief/VERSION` — Product version tracking.
 - `CHANGELOG.md` — Evidence-backed history, including work not yet assigned a later version.
 - `AGENTS.md` & platform shims (`CLAUDE.md`, `GEMINI.md`, `.gemini/settings.json`, `.claude/settings.json`) —
@@ -72,19 +156,18 @@ untracked runtime files in the product repository, they stay out of ordinary ups
 - `journal/` — Your operational session journals and historical logs.
 - `team/` — Your Folder Agents (`team/<agent-name>/`) and active `team/ROSTER.md`.
 - `chief/capabilities.md` — Your installation's capability registry.
-- `chief/learned/` — Installation-local observed lessons and owner-approved promoted rules.
+- `chief/learned/` — Explicitly taught scoped practices with immutable versions, separate receipts and lifecycle events; retained legacy lessons stay inactive until evidenced direct-owner future approval supports a new version. Preserve every byte during upgrades.
 - `chief/installed.md` — Your local onboarding marker.
 
 ---
 
-## Moving or Relocating Folder Chief
+## Moving, ZIP updates and rollback
 
-When moving Folder Chief to a new directory, storage drive, or computer:
-1. **Preserve hidden files:** Ensure hidden files (`.gitignore`, `.claude/`, `.gemini/`, and all `.gitkeep` anchor files) are copied along with visible folders.
-2. **Preserve local memory:** Copy `brain/`, `journal/`, `team/`, `chief/learned/`,
-   `chief/installed.md`, and `chief/capabilities.md`.
-3. **Open and say hello:** Launch your AI assistant in the new directory (`pwd`). The Chief reads `AGENTS.md` and `brain/me.md` and resumes existing context.
-4. **Re-wire capabilities:** Check `chief/capabilities.md` and re-verify any local host tools or environment variables.
+Use the owner-run [side-by-side procedure](backup-move-recover.md#side-by-side-move-zip-update-or-clean-restore).
+Keep the old installation and verified external backup. Rollback preserves both folders and
+compares newer owner files before choosing a working copy; never blindly restore an old whole
+folder over newer knowledge. For Git rollback, reopen the verified external backup (the old
+installation copy), not a Git reset. Copied capability records do not transfer host grants: re-probe.
 
 ---
 
@@ -101,42 +184,17 @@ If a state file is accidentally deleted, corrupted, or missing after a migration
 - `chief/templates/scaffolds/capabilities.md` $\rightarrow$ `chief/capabilities.md`
 - `chief/templates/scaffolds/team-roster.md` $\rightarrow$ `team/ROSTER.md`
 - `chief/templates/scaffolds/journal-entry.md` $\rightarrow$ `journal/YYYY-MM-DD.md`
-- `chief/templates/scaffolds/learned-lesson.md` $\rightarrow$ `chief/learned/<slug>.md`
+- `chief/templates/scaffolds/learned-lesson.md` $\rightarrow$ `chief/learned/YYYY-MM-DD-<meaningful-slug>-v<N>.md`
 
 The Chief initializes only the missing core files listed in `AGENTS.md` at session startup.
 Obsidian files and the task dashboard are optional copies; journal and learned files are created
-when their lifecycle events occur. Reconstruction must never overwrite an existing owner file.
+when their lifecycle events occur. Practice versions, separate receipts, lifecycle events and legacy files must be preserved, not reconstructed as active teachings; see [Memory](memory.md). Reconstruction must never overwrite an existing owner file.
 
 ---
 
-## Upgrade procedure
+## Stop conditions and rollback
 
-When you want to check for or apply an upgrade:
-
-1. **Check status:** Ask the Chief: *"Are there any updates to Folder Chief?"*
-2. **Fetch and diff:** The Chief fetches upstream changes (`git fetch origin` or `git fetch upstream`) and reviews the incoming diff against the manifest.
-3. **Conversational briefing:** The Chief summarizes:
-   - What features, bug fixes, or manual pages have changed.
-   - Confirmation that ignored owner-state paths remain outside the incoming product diff.
-4. **Apply update:** With your consent, the Chief pulls upstream changes:
-   ```bash
-   git pull origin main
-   ```
-5. **Verify:** The Chief checks `chief/VERSION` (which may legitimately remain unchanged for
-   unreleased/current work), reads `CHANGELOG.md`, verifies the operating contract, confirms owner
-   paths remain untracked, and logs the upgrade in today's `journal/YYYY-MM-DD.md`.
-
-The repository currently records a `1.0.0` technical baseline and later work under
-**Unreleased**. It has no Git tags or GitHub Releases in the available history. See
-[`CHANGELOG.md`](../../CHANGELOG.md); do not manufacture a release number from the newest commit.
-
----
-
-## Handling Customizations and Merge Conflicts
-
-If you have customized `AGENTS.md` or contract rules:
-- Standard Git merge strategies apply.
-- If a conflict arises in `AGENTS.md`, the Chief helps resolve it by preserving your custom rules while adopting upstream contract enhancements.
-- Substantive runtime files in `brain/`, `journal/`, `team/`, and the other ignored owner-state
-  paths should not appear in an ordinary upstream diff. Stop and review if an incoming change
-  begins tracking one of those paths.
+There is no background updater or migration service. On a failed check, divergence, conflict,
+unexpected owner-file change or stale index, stop, retain both installations and the external
+backup, and follow [rollback and recovery](backup-move-recover.md#rollback-and-recovery).
+Do not use `reset --hard`, `clean`, force-pull or a blind restore to make checks pass.

@@ -44,9 +44,14 @@ Folder Chief is designed to deliver immediate value in session one, and undeniab
 
 1. Open `brain/me.md` or one of your project notes in a text editor.
 2. In your conversation, make an intentional correction:
-   > *"Update my working style: I prefer bulleted summaries over narrative paragraphs, and our Q3 review is scheduled for September 15th, not September 1st."*
-3. **Verify the behavior:** Your Chief updates the active files, records the knowledge change in `brain/log.md`, dates the superseded text, and records the behavioral lesson in `chief/learned/` as `observed-once` when applicable.
+   > *"Follow-through Steward, from now on, use bulleted summaries. Our Q3 review is scheduled for September 15th, not September 1st."*
+3. **Verify the behavior:** Your Chief updates the fact in the active files, records the knowledge change in `brain/log.md`, and dates the superseded text. Your explicit future instruction is immediately active for Follow-through Steward only, with your wording, scope, and dated history inspectable in `chief/learned/`.
 4. Ask a follow-up question about the Q3 review to confirm it immediately uses the corrected date.
+
+A correction to the current answer does not automatically create an `observed-once` future rule;
+repetition alone never promotes one. Explicitly revoke or replace a taught practice to change it,
+preserving its prior wording and history. Retrieval finds candidates; inspect authoritative Markdown
+and verify its source hash before reliance. Production evidence for these teaching requirements remains OPEN.
 
 ---
 

@@ -63,8 +63,13 @@ it does not silently present yesterday's state as current.
 
 At the end of a session, say *"wrap"*, *"done"*, or *"good night"*. The Chief appends the day's
 operational journal, refreshes `brain/state/today.md`, files durable learning, and confirms in one
-line what it persisted. Behavioral corrections are first recorded in `chief/learned/` as
-`observed-once`; a recurring correction becomes a promoted rule only with owner approval.
+line what it persisted. A correction to the current answer does not automatically become an
+`observed-once` future rule. Explicitly teach future behavior (for example, "Follow-through Steward, from now on, use
+bulleted summaries") and the practice is immediately active for Follow-through Steward only.
+You can inspect your wording, its scope, and dated history in `chief/learned/`, and explicitly
+revoke or replace it while preserving prior wording and history. Repetition alone never promotes
+a practice. Retrieval finds candidates; the Chief must inspect authoritative Markdown and verify
+its source hash before relying on it. Production evidence for these teaching requirements remains OPEN.
 
 ---
 

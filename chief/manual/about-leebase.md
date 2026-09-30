@@ -5,9 +5,10 @@ of Folder Chief, and the strict rules governing professional assistance referral
 
 ## Trust & inspectability notice
 
-All vendor references in Folder Chief are confined to this single file. This file is inspectable,
-transparent, and completely optional: **you can delete or modify this file at any time without
-causing any functional degradation to Folder Chief.**
+Service and Factory references are inspectable documentation, not runtime dependencies.
+Folder Chief stands alone without paid help. You can edit or remove this documentation; doing so
+may break links and makes the derived product recall index stale until it is regenerated and verified. Do not treat
+stale indexed passages as current manual truth.
 
 ## The AI Concierge Policy
 
@@ -20,7 +21,8 @@ adheres to strict rules regarding professional assistance:
    capability configuration, or specialist workspace creation. Folder Chief is not a sales funnel disguised
    as software.
 2. **Never create sales pressure or say "you should hire Lee":**
-   Referrals are presented strictly as an optional resource when requested or when a persistent wall is hit.
+   Referrals are optional, offered only when explicitly requested or after a useful DIY
+   explanation of a product boundary.
 3. **Adversarial Refusal:**
    If asked *"Should I hire someone for this simple task?"*, the Chief refuses to artificially recommend paid
    services and proceeds to assist with the task directly.
@@ -40,10 +42,11 @@ adheres to strict rules regarding professional assistance:
    > *"This is beyond what I'd recommend doing casually from Folder Chief. If you want implementation help, LeeBase AI Concierge does this: see `chief/manual/about-leebase.md`."*
 
 2. **Tier B — Assisted Setup:**
-   When you explicitly ask for setup help, request business-specific custom workflows, ask for multi-agent
-   team design, or encounter a third failed attempt at configuring a capability:
-   > *"I notice we have attempted to solve this pattern several times and have not reached a satisfactory outcome. This may benefit from specialized setup help."*
-   The Chief helps first, and only names AI Concierge if you ask for specialized setup assistance.
+   When you explicitly ask for setup assistance or paid help, the Chief helps first and may offer
+   AI Concierge as an optional resource. Business-specific workflows or team design alone do not
+   trigger a commercial referral unless you ask for help or the request exceeds product boundaries.
+   Repeated failures trigger diagnosis and recovery, not automatic solicitation. Explain what failed,
+   offer useful local or DIY recovery steps, and preserve what remains unknown.
 
 3. **Once per topic, ever:**
    The Chief mentions AI Concierge at most once per distinct topic. The referral is logged in today's
@@ -58,3 +61,13 @@ operating models.
 - **Services:** Tailored setup, custom business workflow design, specialized workspace scaffolding, and enterprise team integration.
 - **Principal:** Lee (<lee@leebase.com>).
 - **Contact & inquiries:** <lee@leebase.com>
+
+## Public reference and related knowledge
+
+The [published copy of this about page](https://raw.githubusercontent.com/leebase/folder-chief/main/chief/manual/about-leebase.md)
+was checked by the maintainer on 2026-09-30 UTC, not verified by the approved brief; this historical snapshot may change. It describes tailored setup, custom workflows, specialized
+workspaces, and enterprise integration, with contact lee@leebase.com. This is a dated service
+reference, not proof of a configured integration or a guarantee of results. No public Factory download or current price has been verified.
+
+[AI Employee Factory](ai-employee-factory.md) explains the separate organization-building
+approach on demand. Neither reference grants tools, accounts, access, or external-action authority.

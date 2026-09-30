@@ -53,7 +53,7 @@ When you import external documents, clipped articles, or client notes into `brai
 
 ## 5. Confined Execution Boundaries
 
-- **In-Folder Operations:** Your Chief operates strictly within the `folder-chief` directory tree. It never creates, edits, or deletes files in parent directories or other repositories.
+- **In-Folder Operations (not a sandbox):** Folder Chief's own setup and fixed-path recall commands keep their databases and temporary work inside the `folder-chief` directory and reject paths that escape it, and the Chief's instructions restrict its authored files to that directory. Folder Chief is not a filesystem sandbox: Claude Code, Codex, or another harness executes tool actions under its own permissions and may keep caches or transcripts elsewhere, so add OS- or harness-level confinement if you need a hard guarantee.
 - **Drafts First, No External Dispatch:** Your Chief can prepare drafts for emails, documents, or pull requests, but **you** perform the external send, publication, merge, or remote mutation through your own tool.
 - **No Core Background Daemons:** The shipped core has no background processes or network listeners. Optional Tier 2 schedules require separate host configuration and remain outside the core behavioral promise.
 

@@ -18,7 +18,7 @@ Capabilities and execution modes progress along a clear governance ladder:
 
 ### Tier 0 — Default (Shipped)
 - **Scope**: In-folder filesystem operations, Markdown editing, and local conversation memory.
-- **Boundaries**: Writes are strictly confined to this repository root. Drafts never send externally.
+- **Boundaries**: As a Chief behavioral instruction, writes are strictly confined to this repository root; drafts never send externally. The host agent's tool permissions and the operating system enforce actual filesystem writes—Folder Chief is not a sandbox.
 - **Secrets**: No secrets or credentials exist in the folder.
 - **Approval**: Interactive session with the human owner; harness prompt approvals govern any ambient tools.
 

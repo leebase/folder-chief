@@ -1,3 +1,18 @@
+## 2026-09-30 — Public testing candidate
+
+- Present Folder Chief as a free AI chief of staff in owner-controlled files, powered by an existing working Claude Code or Codex, with standing jobs, explicit practices, local recall, and history.
+- Point onboarding and training sources to the public testing repository and GitHub source ZIP, using matching README and job files. Preserve all seven storyboard chapters, illustration labels, and the rule that an uncoached pilot receives no video before observation.
+- Clarify Project Guide, Decision Partner, and Follow-through Steward, dated sourced results, adoption of recommendations, conversational employee creation, and explicit scoped teaching that can be replaced or revoked.
+- Keep ordinary owner approval separate from checksum verification and the semantic probe. Denial or failure leaves recall inactive with a retry path; local embedding works offline after fetch. The cloud agent and provider costs/privacy remain separate.
+- Distinguish authoritative Markdown, the maintainer-preloaded replaceable product index and manifest, and separate owner memory. Document ignored owner data, independent verified backups with writers closed, reviewed fast-forward Git updates, new-folder ZIP updates, and removal boundaries.
+- Record the finite Linux x86-64, Windows x64, and M5 macOS arm64 testing matrix, including observed setup times of 9.555 seconds on Windows and 3.475 seconds on M5 macOS. Intel Mac and Linux ARM remain unverified and unsupported for V1.
+- The candidate is not a human-accepted V1 or tagged release; the historic VERSION value remains 1.0.0. The uncoached human pilot is OPEN. No generated video, native Windows/Mac agent UI proof, platform bundles, new test runs, or subsequent publication push is claimed.
+- Remove the legacy tracked `brain/me.md.bak` from product source; warn that a Git merge would delete it and document a verified new-folder owner-data migration instead of permitting that merge.
+
+## Historical entries — original content below
+
+The following entries describe earlier states. Read the current [product contract](docs/product-contract-v1.md) for the September 30, 2026 public testing candidate.
+
 # Folder Chief change history
 
 This file records product changes supported by repository history. `chief/VERSION` is the
@@ -5,6 +20,18 @@ authority for the checked-out product version. A heading here does not by itself
 Git tag or GitHub Release exists.
 
 ## Unreleased
+
+### Local development candidate — 2026-09-30
+
+Implemented source includes complete preloaded Markdown + SQLite index, pinned acquisition
+and functional probe, three Chief-session jobs, conversational custom roles, explicit future
+practice with immutable history, checkpointed return and receipt-bounded lost-index recovery,
+reversible Git/ZIP backup guides and a read-only byte-comparison tool, and optional dated
+Factory knowledge. The historical two-strike learning entry below is now replaced in this
+local candidate by explicit future teaching.
+These source features have finite machine evidence; non-Lee human acceptance, native validation
+outside Linux, and final release remain open. `chief/VERSION` stays `1.0.0` under Unreleased.
+This local candidate does not establish public-main availability, a tag, or a released V1.
 
 The default branch contains the following improvements after the `1.0.0` technical baseline.
 `chief/VERSION` still reports `1.0.0`; these changes have not been assigned a later product

@@ -7,7 +7,7 @@ This document defines Folder Chief's security architecture, governance maturity 
 Folder Chief is designed with a fundamental safety advantage: **it is a folder, not a server**.
 - It has no listening network ports, background daemons, or open sockets.
 - It acts only when you explicitly open a supported interactive harness in this directory.
-- Its behavioral write boundary is strictly confined to this repository root.
+- Its behavioral write boundary is a Chief instruction: stay strictly within this repository root. Folder Chief's own commands keep their writes in-folder, and the Chief's instructions restrict its authored files to that folder. Actual filesystem writes are enforced by the host agent's tool permissions and the operating system, not by Folder Chief, which is not a sandbox.
 
 The underlying AI harness (Claude Code, Codex CLI, Gemini CLI, OpenCode) runs with the privileges of your local user account. Folder Chief core is 100% interactive, local, and inert-by-default. Security in Folder Chief is established through explicit governance tiers, strict write boundaries, reference-only secrets, universal source trust defenses, and human-in-the-loop controls.
 
@@ -41,7 +41,7 @@ Some AI harnesses natively search subdirectories for instruction files (such as 
 
 ### Tier 0 — Default (Shipped Core)
 - **Execution model**: 100% interactive, local, and inert-by-default.
-- **Filesystem writes**: Confined strictly to files below the Folder Chief repository root.
+- **Filesystem writes**: As a Chief behavioral instruction, writes are strictly confined to files below the Folder Chief repository root; this instruction is not weakened here. It is a role instruction, not an OS sandbox: the host agent's tool permissions (Claude Code, Codex CLI, Gemini CLI, OpenCode) and the operating system enforce which paths can actually be written.
 - **External actions**: "Drafts never send" (Operating Rule 4). All messages, emails, pull requests, and publications are prepared as in-folder drafts for human review.
 - **Secrets**: Zero credentials in the repository.
 - **Approval mechanism**: Interactive conversation. The harness's own permission prompts govern any ambient tools.

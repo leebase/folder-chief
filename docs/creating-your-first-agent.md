@@ -1,72 +1,28 @@
-# Creating Your First Specialist Workspace
+# Create an Employee Through Chief
 
-> **When a responsibility deserves its own desk, your Chief sets up a specialist.**
+Say: “Create an employee who keeps our API examples synchronized with the implementation.” Chief proposes an **API Example Steward**, using supplied sources and preparing fixes in its own workspace. You do not write a system prompt or open another terminal. Chief does the named work in this root conversation when you ask.
 
-As you work with Folder Chief, certain projects or recurring tasks will develop their own cadence, documents, and specialized requirements—such as preparing client proposals, conducting deep market research, or managing weekly status reports.
+Chief asks only what's missing: where the examples and implementation are, and what observable check would show the result is right. Sources are read-only by default; proposed patches stay in the role's work folder. Creating a role grants no source edits, outside writes or tool permissions.
 
-Rather than cluttering your main Chief's working context, your Chief can scaffold a dedicated **Folder Agent workspace** under `team/<name>/`.
+Before creating anything, Chief previews name, job, source scope, outputs, owner-only actions, on-demand cadence, evidence, success and practices for your acceptance. “Every Friday” means a reminder ritual for you to invoke, not a scheduled run.
 
----
+## What gets created
 
-## The Four Core Principles
+After acceptance, Chief chooses an unused safe slug and copies the existing template to `team/api-example-steward/`: compact `AGENTS.md` (at most 100 lines), existing harness shims, `direction.md`, `notes/`, `work/`, `log.md` and `tests/acceptance.md`. Existing roles are never overwritten.
+Chief checks actual readable files and canonical paths without symlink escape, plus a normal case and a stop case. Missing access or an unverifiable outcome leaves the role draft with a concrete explanation. Explicitly accepted outside sources also need actual harness read permission; supplied in-folder copies are an alternative. Role writes stay inside its workspace.
 
-1. **Your Chief remains the manager:** You interact primarily with your Chief. Your Chief helps direct, coordinate, and review the specialist's work.
-2. **One job, one room:** Each specialist workspace has a single, bounded responsibility and its own local files.
-3. **You are in complete control:** You can inspect a specialist's instructions, modify its boundaries, or retire it at any time.
-4. **Nothing runs unattended:** Specialists do not run in the background. To invoke a specialist, you open a terminal in its directory (`team/<name>/`) and launch your AI CLI.
+You may ask Chief to prepare an explicit one-action approval for applying a reviewed edit. Before any permitted action, Chief checks current root instructions and harness authority and shows the exact file and change. A role contract supplies no standing permission. If current authority forbids the action, including outside-root writes, Chief explains the limitation and offers a patch for you to apply.
 
----
+## First useful assignment
 
-## How Your Chief Identifies the Need
+Chief offers: “Check one API example now.” On your request it compares an opened example to opened implementation, leaves a dated cited report and proposed patch in role work/, and shows what was checked and what remains unknown. For example, `limit` versus implemented `page_size` is an observable mismatch; it does not prove the corrected example runs. Unavailable implementation means stop and ask, not guessed success.
 
-Your Chief follows a **Recurring Pattern Recognition** rule:
+For a different job, say: “Create a Receipt Organizer for these receipts.” With two readable Markdown receipts for 12.50 and 7.25 in the same currency, the first assignment can produce a source-linked table and checked total of 19.75. Missing currency or conflicting amounts means mark unknowns and ask. Originals stay unchanged; nothing is transmitted or filed.
 
-> If you and your Chief encounter the same unresolved need or recurring workflow three times (e.g., the 3rd proposal, 3rd research brief, or 3rd reconciliation), your Chief will notice the pattern and proactively offer:
->
-> *"I notice this is the third proposal we've prepared together. If you'd like, I can set up a dedicated Proposal Specialist workspace so it has a permanent home. Would you like to do that?"*
+Creating the workspace is only setup. Chief must inspect the first result against its sources before reporting useful work. Results retain actual timestamps, source dates, assumptions, unknowns and draft status unless you explicitly adopt them.
 
-Your Chief will **never** create a specialist workspace without your explicit permission.
+## Control and history
 
----
-
-## The 4-Question Specialist Interview
-
-When you agree to create a specialist workspace, your Chief conducts a brief, 2-minute interview:
-
-1. **Outcome:** What specific deliverables or results should this specialist produce?
-2. **Boundaries:** What should this specialist *never* do on its own? (e.g., never send emails, never delete files).
-3. **Memory Read-Scope:** Which specific folders or notes in `brain/` should this specialist be allowed to read?
-4. **The Verifiability Gate:** *How will we both know the specialist's output is correct?*
-   - If there is no clear way to verify the output against evidence, your Chief will advise against creating the specialist until verifiable criteria are established.
-
----
-
-## What a Specialist Workspace Looks Like
-
-Once approved, your Chief creates a clean, self-contained directory:
-
-```
-team/proposal-specialist/
-├── AGENTS.md        # The specialist's specific role, rules, and boundaries
-├── CLAUDE.md        # Entry point for Claude Code
-├── GEMINI.md        # Entry point for Gemini CLI
-├── direction.md     # Active work assignments and instructions from you/Chief
-├── log.md           # Completed assignments and output logs
-├── notes/           # Specialist reference notes and domain context
-├── work/            # Finished drafts, deliverables, and reports
-└── tests/
-    └── acceptance.md # Verification scenarios to test output quality
-```
-
----
-
-## How to Work with Your Specialist
-
-1. **Assign Work:** Your Chief drafts instructions into `team/proposal-specialist/direction.md`.
-2. **Launch the Specialist:**
-   ```bash
-   cd team/proposal-specialist
-   claude   # or codex, gemini, opencode
-   ```
-3. **Execute:** The specialist reads `direction.md`, performs the task, and places the completed deliverable in `work/`.
-4. **Review & Return:** You return to the root folder. Your Chief inspects `work/` and `log.md` against the acceptance scenarios. Only after verification does the Chief decide whether a durable finding belongs in `brain/`; the specialist never writes shared memory itself.
+“Disable this employee” stops assignments and preserves files. “Retire it” marks it retired at the same path, preserving links and history. Reactivation checks your acceptance, current scope and actual access again. Deletion is a separate explicit choice after a preview of affected files, links and backup/history; retirement does not delete.
+Chief handles roster, journal and shared brain indexing; specialist results stay inside the role. Custom role data survives product upgrades. A correction fixes the current output with preserved history; saving a future preference is not part of this step.
+These Markdown boundaries guide behavior; the underlying harness supplies actual permissions. See [the role procedure](../chief/manual/agents.md).

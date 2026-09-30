@@ -1,0 +1,2345 @@
+{
+  "schema_version": 1,
+  "files": {
+    ".claude/skills/README.md": {
+      "sha256": "dd5db8a2cfac0d4b931c2b33eb3df5429425249c12204c1218a27cf2aadfff3a",
+      "headings": [
+        {
+          "anchor": "agent-skills",
+          "title": "Agent Skills"
+        },
+        {
+          "anchor": "structure",
+          "title": "Structure"
+        },
+        {
+          "anchor": "cross-harness-discovery",
+          "title": "Cross-harness discovery"
+        },
+        {
+          "anchor": "authoring-rules",
+          "title": "Authoring rules"
+        }
+      ]
+    },
+    ".claude/skills/sqlite-mem/SKILL.md": {
+      "sha256": "796e3b28e4044b2838b79f7ecffb0b7c37294c1a5df9bca22218bb4c6907bfb3",
+      "headings": [
+        {
+          "anchor": "folder-chief-local-recall",
+          "title": "Folder Chief local recall"
+        },
+        {
+          "anchor": "product-questions-about-folder-chief",
+          "title": "Product questions about Folder Chief"
+        },
+        {
+          "anchor": "owner-decisions-and-durable-memory",
+          "title": "Owner decisions and durable memory"
+        },
+        {
+          "anchor": "explicit-practices-and-bounded-retirement",
+          "title": "Explicit practices and bounded retirement"
+        }
+      ]
+    },
+    "AGENTS.md": {
+      "sha256": "85e4d7dc1402ab352ea1bf5c208ede23a9832f17cc904362acb3e411cbc66e3e",
+      "headings": [
+        {
+          "anchor": "folder-chief",
+          "title": "Folder Chief"
+        },
+        {
+          "anchor": "session-lifecycle-open-checkpoint-and-wrap",
+          "title": "Session lifecycle: open, checkpoint, and wrap"
+        },
+        {
+          "anchor": "ready-jobs-through-chief",
+          "title": "Ready jobs through Chief"
+        },
+        {
+          "anchor": "shared-ready-job-persistence-and-recall",
+          "title": "Shared ready-job persistence and recall"
+        },
+        {
+          "anchor": "explicit-future-teaching-role-or-chief-only",
+          "title": "Explicit future teaching (role or Chief only)"
+        },
+        {
+          "anchor": "first-conversation-and-ready-jobs",
+          "title": "First conversation and ready jobs"
+        },
+        {
+          "anchor": "eight-operating-rules",
+          "title": "Eight operating rules"
+        },
+        {
+          "anchor": "boundaries-and-memory-authority",
+          "title": "Boundaries and memory authority"
+        },
+        {
+          "anchor": "brain-and-staff-workflow",
+          "title": "Brain and staff workflow"
+        },
+        {
+          "anchor": "upgrades-and-product-limits",
+          "title": "Upgrades and product limits"
+        },
+        {
+          "anchor": "escalation-and-ai-concierge-policy",
+          "title": "Escalation and AI Concierge policy"
+        }
+      ]
+    },
+    "CHANGELOG.md": {
+      "sha256": "5c52075e8e8bbd33e72027a6a3df26fe353b1447e706cda186a4793f234453c5",
+      "headings": [
+        {
+          "anchor": "2026-09-30-public-testing-candidate",
+          "title": "2026-09-30 \u2014 Public testing candidate"
+        },
+        {
+          "anchor": "historical-entries-original-content-below",
+          "title": "Historical entries \u2014 original content below"
+        },
+        {
+          "anchor": "folder-chief-change-history",
+          "title": "Folder Chief change history"
+        },
+        {
+          "anchor": "unreleased",
+          "title": "Unreleased"
+        },
+        {
+          "anchor": "local-development-candidate-2026-09-30",
+          "title": "Local development candidate \u2014 2026-09-30"
+        },
+        {
+          "anchor": "added",
+          "title": "Added"
+        },
+        {
+          "anchor": "changed",
+          "title": "Changed"
+        },
+        {
+          "anchor": "fixed-and-validated",
+          "title": "Fixed and validated"
+        },
+        {
+          "anchor": "100-technical-baseline-2026-08-23",
+          "title": "1.0.0 technical baseline \u2014 2026-08-23"
+        },
+        {
+          "anchor": "earlier-development-milestones-2026-08-23",
+          "title": "Earlier development milestones \u2014 2026-08-23"
+        },
+        {
+          "anchor": "maintaining-this-file",
+          "title": "Maintaining this file"
+        }
+      ]
+    },
+    "CLAUDE.md": {
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "headings": [
+        {
+          "anchor": "",
+          "title": ""
+        }
+      ]
+    },
+    "GEMINI.md": {
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "headings": [
+        {
+          "anchor": "",
+          "title": ""
+        }
+      ]
+    },
+    "README.md": {
+      "sha256": "615002a604cbfc8f79bc7e2bc5e00a23b31e21192ea913c1d08f4aec4d69883e",
+      "headings": [
+        {
+          "anchor": "folder-chief",
+          "title": "Folder Chief"
+        },
+        {
+          "anchor": "try-the-public-testing-candidate",
+          "title": "Try the public testing candidate"
+        },
+        {
+          "anchor": "three-ways-to-start",
+          "title": "Three ways to start"
+        },
+        {
+          "anchor": "correct-teach-or-change-roles",
+          "title": "Correct, teach, or change roles"
+        }
+      ]
+    },
+    "chief/jobs/decision-partner.md": {
+      "sha256": "5c566611a53512b3eeb24c7bbafeada83c253a939e9c8be26f85775d8f601059",
+      "headings": [
+        {
+          "anchor": "job-decision-partner",
+          "title": "Job: Decision Partner"
+        },
+        {
+          "anchor": "inputs-and-read-scope",
+          "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "finite-checklist",
+          "title": "Finite checklist"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
+        }
+      ]
+    },
+    "chief/jobs/follow-through-steward.md": {
+      "sha256": "317a507d01c0169a1d866ca18b3d2bdc09e602b07046a0edae466a09694c14fe",
+      "headings": [
+        {
+          "anchor": "job-follow-through-steward",
+          "title": "Job: Follow-through Steward"
+        },
+        {
+          "anchor": "inputs-and-read-scope",
+          "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "finite-checklist",
+          "title": "Finite checklist"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
+        }
+      ]
+    },
+    "chief/jobs/project-guide.md": {
+      "sha256": "b0771199d167deebf7eff7c291880fe5a5d7c8fc0d0bead64783696b24866893",
+      "headings": [
+        {
+          "anchor": "job-project-guide",
+          "title": "Job: Project Guide"
+        },
+        {
+          "anchor": "inputs-and-read-scope",
+          "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "finite-checklist",
+          "title": "Finite checklist"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
+        }
+      ]
+    },
+    "chief/knowledge/README.md": {
+      "sha256": "0acf2eb67409816f23c6821e31896f8933323b7d4dc9a39d098b7bc93a3f600c",
+      "headings": [
+        {
+          "anchor": "product-documentation-index",
+          "title": "Product Documentation Index"
+        },
+        {
+          "anchor": "architecture",
+          "title": "Architecture"
+        },
+        {
+          "anchor": "boundary-provenance",
+          "title": "Boundary & Provenance"
+        }
+      ]
+    },
+    "chief/manual/about-leebase.md": {
+      "sha256": "eb6f75ba816a3eb5ca76dbecc86a489fa1bd9b5ab44d1ae6b1d832c6f14659b4",
+      "headings": [
+        {
+          "anchor": "about-leebase-ai-concierge-boundary-escalation",
+          "title": "About LeeBase AI Concierge & Boundary Escalation"
+        },
+        {
+          "anchor": "trust-inspectability-notice",
+          "title": "Trust & inspectability notice"
+        },
+        {
+          "anchor": "the-ai-concierge-policy",
+          "title": "The AI Concierge Policy"
+        },
+        {
+          "anchor": "anti-sales-guardrails",
+          "title": "Anti-Sales Guardrails"
+        },
+        {
+          "anchor": "referral-tiers",
+          "title": "Referral Tiers"
+        },
+        {
+          "anchor": "what-leebase-ai-concierge-provides",
+          "title": "What LeeBase AI Concierge provides"
+        },
+        {
+          "anchor": "public-reference-and-related-knowledge",
+          "title": "Public reference and related knowledge"
+        }
+      ]
+    },
+    "chief/manual/agents.md": {
+      "sha256": "8d23445fb002f839a890ffcfdbb7a96e6fd7a7421bb404bf248c070cc5559599",
+      "headings": [
+        {
+          "anchor": "folder-agents",
+          "title": "Folder Agents"
+        },
+        {
+          "anchor": "conversation-and-acceptance",
+          "title": "Conversation and acceptance"
+        },
+        {
+          "anchor": "creation-and-activation-checks",
+          "title": "Creation and activation checks"
+        },
+        {
+          "anchor": "work-and-evidence",
+          "title": "Work and evidence"
+        },
+        {
+          "anchor": "two-unlike-examples",
+          "title": "Two unlike examples"
+        },
+        {
+          "anchor": "lifecycle-and-history",
+          "title": "Lifecycle and history"
+        },
+        {
+          "anchor": "existing-owner-roles",
+          "title": "Existing owner roles"
+        }
+      ]
+    },
+    "chief/manual/ai-employee-factory.md": {
+      "sha256": "7439f12cc9fae3b61ef60f92912a915397e920bac2b646b7ce4aa5fb0a029935",
+      "headings": [
+        {
+          "anchor": "ai-employee-factory",
+          "title": "AI Employee Factory"
+        },
+        {
+          "anchor": "what-it-means",
+          "title": "What it means"
+        },
+        {
+          "anchor": "when-it-is-relevant",
+          "title": "When it is relevant"
+        },
+        {
+          "anchor": "diy-or-optional-help",
+          "title": "DIY or optional help"
+        },
+        {
+          "anchor": "limits-and-dated-evidence",
+          "title": "Limits and dated evidence"
+        }
+      ]
+    },
+    "chief/manual/backup-move-recover.md": {
+      "sha256": "f335508304cacd029f195cc6aace68ebb3c608b695bfbeba3dd4244a12752a47",
+      "headings": [
+        {
+          "anchor": "backup-move-and-recover",
+          "title": "Backup, Move, and Recover"
+        },
+        {
+          "anchor": "the-direct-answer-how-backup-works",
+          "title": "The Direct Answer: How Backup Works"
+        },
+        {
+          "anchor": "verified-full-folder-backup",
+          "title": "Verified full-folder backup"
+        },
+        {
+          "anchor": "side-by-side-move-zip-update-or-clean-restore",
+          "title": "Side-by-side move, ZIP update or clean restore"
+        },
+        {
+          "anchor": "rollback-and-recovery",
+          "title": "Rollback and recovery"
+        },
+        {
+          "anchor": "reconstructing-missing-state-files-from-scaffolds",
+          "title": "Reconstructing Missing State Files from Scaffolds"
+        },
+        {
+          "anchor": "secret-exposure-and-leak-recovery",
+          "title": "Secret Exposure and Leak Recovery"
+        },
+        {
+          "anchor": "removing-an-installation",
+          "title": "Removing an installation"
+        }
+      ]
+    },
+    "chief/manual/brain.md": {
+      "sha256": "3c549a8fb5392859540a39fdc91060f4e93d4a9511ca08f698c0fa5d077839f5",
+      "headings": [
+        {
+          "anchor": "brain-operations",
+          "title": "Brain operations"
+        },
+        {
+          "anchor": "zones-and-authority",
+          "title": "Zones and authority"
+        },
+        {
+          "anchor": "universal-source-trust-boundary-ingest-defense",
+          "title": "Universal Source Trust Boundary & Ingest Defense"
+        },
+        {
+          "anchor": "ingest-inbox-to-integrated-knowledge",
+          "title": "Ingest: inbox to integrated knowledge"
+        },
+        {
+          "anchor": "query-index-first-memory-precedence",
+          "title": "Query: index first & memory precedence"
+        },
+        {
+          "anchor": "lint-report-drift-do-not-rewrite",
+          "title": "Lint: report drift, do not rewrite"
+        },
+        {
+          "anchor": "links-to-the-other-procedures",
+          "title": "Links to the other procedures"
+        }
+      ]
+    },
+    "chief/manual/capabilities/browser.md": {
+      "sha256": "675a461fb826cafb48928f4f478bf8cd12ba6c9685deaee476841732e8e933af",
+      "headings": [
+        {
+          "anchor": "browser-automation",
+          "title": "Browser automation"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up",
+          "title": "How to set it up"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/calendar.md": {
+      "sha256": "a8193eeb36f43181fdbb886915d26bda0b875139e432a6508dcba6d8c6419d28",
+      "headings": [
+        {
+          "anchor": "calendar-integration",
+          "title": "Calendar integration"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up-illustrative-reference",
+          "title": "How to set it up (Illustrative Reference)"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/email.md": {
+      "sha256": "955a9a9327e849baa51d0349f07b6adf10e153cd5b79a04ef651d231cecfbda1",
+      "headings": [
+        {
+          "anchor": "email-reading-and-drafting",
+          "title": "Email reading and drafting"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up-illustrative-reference",
+          "title": "How to set it up (Illustrative Reference)"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/git-github.md": {
+      "sha256": "d4a31046f4dae58e1f7be844a4714a492a74cf3a4a9af2d0449188353b0acefc",
+      "headings": [
+        {
+          "anchor": "git-version-control-and-repository-remotes",
+          "title": "Git version control and repository remotes"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "understanding-git-vs-personal-memory-backup-crucial-distinction",
+          "title": "Understanding Git vs Personal Memory Backup (Crucial Distinction)"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "remote-topology-upstream-vs-origin",
+          "title": "Remote topology: `upstream` vs `origin`"
+        },
+        {
+          "anchor": "setting-up-remotes",
+          "title": "Setting up remotes"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/google-drive.md": {
+      "sha256": "2a33a61d1260cb38e660f34b75467a33450bdf2eb17cf101265f200f1f780fb0",
+      "headings": [
+        {
+          "anchor": "google-drive-integration",
+          "title": "Google Drive integration"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up-illustrative-reference",
+          "title": "How to set it up (Illustrative Reference)"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/index.md": {
+      "sha256": "3033bfa28f72798b661a8f865181cb9ccf18597e7163a879a7346215e45aa971",
+      "headings": [
+        {
+          "anchor": "capabilities-overview",
+          "title": "Capabilities overview"
+        },
+        {
+          "anchor": "possible-versus-actual",
+          "title": "Possible versus actual"
+        },
+        {
+          "anchor": "maturity-tiers",
+          "title": "Maturity tiers"
+        },
+        {
+          "anchor": "tier-0-default-shipped",
+          "title": "Tier 0 \u2014 Default (Shipped)"
+        },
+        {
+          "anchor": "tier-1-connected",
+          "title": "Tier 1 \u2014 Connected"
+        },
+        {
+          "anchor": "tier-2-unattended-scheduled",
+          "title": "Tier 2 \u2014 Unattended & Scheduled"
+        },
+        {
+          "anchor": "beyond-tier-2-product-boundary",
+          "title": "Beyond Tier 2 \u2014 Product Boundary"
+        },
+        {
+          "anchor": "secrets-rules",
+          "title": "Secrets rules"
+        },
+        {
+          "anchor": "capability-guides",
+          "title": "Capability guides"
+        }
+      ]
+    },
+    "chief/manual/capabilities/notifications.md": {
+      "sha256": "e8588f34804c2fbe22fcff8487fba303e3c288c72df81459bc67bcbdfe53ad94",
+      "headings": [
+        {
+          "anchor": "notifications-optional-advanced-extension",
+          "title": "Notifications (Optional Advanced Extension)"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up",
+          "title": "How to set it up"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/scheduled-runs.md": {
+      "sha256": "59b7eb48392bd297564f081cfb2a651e6fb5a470ffc6e70a28858634cd2a3651",
+      "headings": [
+        {
+          "anchor": "scheduled-and-unattended-runs-optional-advanced-extension",
+          "title": "Scheduled and unattended runs (Optional Advanced Extension)"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up",
+          "title": "How to set it up"
+        },
+        {
+          "anchor": "1-create-a-standing-instruction-file",
+          "title": "1. Create a standing instruction file"
+        },
+        {
+          "anchor": "2-test-the-harness-headless-command-interactively",
+          "title": "2. Test the harness headless command interactively"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "3-add-only-the-verified-wrapper-to-the-host-scheduler",
+          "title": "3. Add only the verified wrapper to the host scheduler"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/shell.md": {
+      "sha256": "f4645722b816761a1c44f2005f2f1c75fe2427cc76a1eb1549116381d34f3576",
+      "headings": [
+        {
+          "anchor": "shell-execution",
+          "title": "Shell execution"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up",
+          "title": "How to set it up"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/capabilities/sqlite-mem.md": {
+      "sha256": "070b168e68e330127677915db957270df019da53c85860668eef950f90586146",
+      "headings": [
+        {
+          "anchor": "semantic-memory-index-sqlite-mem",
+          "title": "Semantic memory index (sqlite-mem)"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "first-use-agent-path",
+          "title": "First-use agent path"
+        },
+        {
+          "anchor": "owner-memory-path",
+          "title": "Owner memory path"
+        },
+        {
+          "anchor": "boundaries-and-maintenance",
+          "title": "Boundaries and maintenance"
+        }
+      ]
+    },
+    "chief/manual/capabilities/web.md": {
+      "sha256": "69456705ca4e7844e0c80c44fd4e9ce28517d1c54251e1f623b77f21616ee3cb",
+      "headings": [
+        {
+          "anchor": "web-fetch-and-search",
+          "title": "Web fetch and search"
+        },
+        {
+          "anchor": "what-it-enables",
+          "title": "What it enables"
+        },
+        {
+          "anchor": "status-validation",
+          "title": "Status & Validation"
+        },
+        {
+          "anchor": "what-it-requires",
+          "title": "What it requires"
+        },
+        {
+          "anchor": "security-implications",
+          "title": "Security implications"
+        },
+        {
+          "anchor": "how-to-set-it-up",
+          "title": "How to set it up"
+        },
+        {
+          "anchor": "claude-code",
+          "title": "Claude Code"
+        },
+        {
+          "anchor": "codex-cli",
+          "title": "Codex CLI"
+        },
+        {
+          "anchor": "gemini-cli",
+          "title": "Gemini CLI"
+        },
+        {
+          "anchor": "opencode",
+          "title": "OpenCode"
+        },
+        {
+          "anchor": "how-to-verify-it-works",
+          "title": "How to verify it works"
+        },
+        {
+          "anchor": "how-to-revoke-it",
+          "title": "How to revoke it"
+        }
+      ]
+    },
+    "chief/manual/harnesses.md": {
+      "sha256": "66f352c72c5492d9a5c604a1a5c35c408528a067e4b9ecbc8535491b349bbaf3",
+      "headings": [
+        {
+          "anchor": "folder-chief-harness-guide",
+          "title": "Folder Chief harness guide"
+        },
+        {
+          "anchor": "evidence-and-entry-files",
+          "title": "Evidence and entry files"
+        },
+        {
+          "anchor": "launch-and-approvals",
+          "title": "Launch and approvals"
+        },
+        {
+          "anchor": "behavior-checklist",
+          "title": "Behavior checklist"
+        },
+        {
+          "anchor": "jobs-and-recovery",
+          "title": "Jobs and recovery"
+        }
+      ]
+    },
+    "chief/manual/index.md": {
+      "sha256": "6e64dffbe62aa326952804328573cc71c1b33bce5395ba29d921d4f3d90ebb50",
+      "headings": [
+        {
+          "anchor": "folder-chief-manual",
+          "title": "Folder Chief manual"
+        },
+        {
+          "anchor": "how-to-answer-self-questions",
+          "title": "How to answer self-questions"
+        },
+        {
+          "anchor": "manual-map",
+          "title": "Manual map"
+        },
+        {
+          "anchor": "quick-answers",
+          "title": "Quick answers"
+        },
+        {
+          "anchor": "the-non-negotiable-distinctions",
+          "title": "The non-negotiable distinctions"
+        },
+        {
+          "anchor": "product-scope",
+          "title": "Product scope"
+        }
+      ]
+    },
+    "chief/manual/memory.md": {
+      "sha256": "82ccf9ca7e934851f0a8fc8a5e1e4c58e839f7e3d2c295b511965f30d9018495",
+      "headings": [
+        {
+          "anchor": "memory",
+          "title": "Memory"
+        },
+        {
+          "anchor": "session-lifecycle-open-re-entry-and-wrap",
+          "title": "Session lifecycle: open, re-entry, and wrap"
+        },
+        {
+          "anchor": "1-session-start-hot-state-re-entry",
+          "title": "1. Session start & hot-state re-entry"
+        },
+        {
+          "anchor": "input-evidence-and-return-checks",
+          "title": "Input evidence and return checks"
+        },
+        {
+          "anchor": "2-useful-work-checkpoints",
+          "title": "2. Useful-work checkpoints"
+        },
+        {
+          "anchor": "3-session-wrap-protocol-supplemental",
+          "title": "3. Session wrap protocol (supplemental)"
+        },
+        {
+          "anchor": "memory-precedence-authority-hierarchy",
+          "title": "Memory Precedence & Authority Hierarchy"
+        },
+        {
+          "anchor": "temporal-tags-status-metadata",
+          "title": "Temporal Tags & Status Metadata"
+        },
+        {
+          "anchor": "what-gets-remembered",
+          "title": "What gets remembered"
+        },
+        {
+          "anchor": "recoverable-distillation-receipts",
+          "title": "Recoverable distillation receipts"
+        },
+        {
+          "anchor": "owner-requested-recovery-of-a-lost-derived-owner-db",
+          "title": "Owner-requested recovery of a lost derived owner DB"
+        },
+        {
+          "anchor": "explicit-future-practices-chieflearned",
+          "title": "Explicit future practices (`chief/learned/`)"
+        },
+        {
+          "anchor": "immutable-version-and-separate-lifecycle",
+          "title": "Immutable version and separate lifecycle"
+        },
+        {
+          "anchor": "applicable-work-recall-and-legacy-safety",
+          "title": "Applicable-work recall and legacy safety"
+        },
+        {
+          "anchor": "universal-source-trust-evidence-boundary",
+          "title": "Universal Source Trust & Evidence Boundary"
+        },
+        {
+          "anchor": "onboarding-marker-is-separate-from-profile",
+          "title": "Onboarding marker is separate from profile"
+        },
+        {
+          "anchor": "correction-supersession-and-contradiction",
+          "title": "Correction, supersession, and contradiction"
+        },
+        {
+          "anchor": "forgetting-and-deletion",
+          "title": "Forgetting and deletion"
+        },
+        {
+          "anchor": "optional-git-history-purge",
+          "title": "Optional Git history purge"
+        },
+        {
+          "anchor": "honest-recall",
+          "title": "Honest recall"
+        }
+      ]
+    },
+    "chief/manual/security.md": {
+      "sha256": "c331c17c6cf6e4471f1d0bca27bc3f80db3c432522f72123d3ee6e7548ac8a79",
+      "headings": [
+        {
+          "anchor": "security-and-governance",
+          "title": "Security and governance"
+        },
+        {
+          "anchor": "the-core-security-posture",
+          "title": "The core security posture"
+        },
+        {
+          "anchor": "ai-provider-processing-privacy-disclosure",
+          "title": "AI Provider Processing & Privacy Disclosure"
+        },
+        {
+          "anchor": "universal-source-trust-boundary-ingest-defense",
+          "title": "Universal Source Trust Boundary & Ingest Defense"
+        },
+        {
+          "anchor": "residual-risk-harness-auto-loading-of-subtree-files",
+          "title": "Residual Risk: Harness Auto-Loading of Subtree Files"
+        },
+        {
+          "anchor": "governance-maturity-ladder",
+          "title": "Governance maturity ladder"
+        },
+        {
+          "anchor": "tier-0-default-shipped-core",
+          "title": "Tier 0 \u2014 Default (Shipped Core)"
+        },
+        {
+          "anchor": "tier-1-connected",
+          "title": "Tier 1 \u2014 Connected"
+        },
+        {
+          "anchor": "tier-2-optional-advanced-extensions-unattended-scheduled",
+          "title": "Tier 2 \u2014 Optional Advanced Extensions (Unattended & Scheduled)"
+        },
+        {
+          "anchor": "beyond-tier-2-product-boundary-leebase-ai-concierge-referral",
+          "title": "Beyond Tier 2 \u2014 Product boundary & LeeBase AI Concierge referral"
+        },
+        {
+          "anchor": "reference-only-secrets-model",
+          "title": "Reference-only secrets model"
+        },
+        {
+          "anchor": "git-leak-recovery-procedure",
+          "title": "Git leak recovery procedure"
+        },
+        {
+          "anchor": "or-replace-the-secret-text-across-all-history",
+          "title": "Or replace the secret text across all history:"
+        }
+      ]
+    },
+    "chief/manual/upgrade.md": {
+      "sha256": "35dfc5a02f6619b71f57d626f94334fd767bde0376affec619cac2cd1314e1f0",
+      "headings": [
+        {
+          "anchor": "upgrading-folder-chief-ownership-lifecycle",
+          "title": "Upgrading Folder Chief & Ownership Lifecycle"
+        },
+        {
+          "anchor": "the-git-native-upgrade-model",
+          "title": "The Git-Native Upgrade Model"
+        },
+        {
+          "anchor": "1-cloning-upstream",
+          "title": "1. Cloning Upstream"
+        },
+        {
+          "anchor": "legacy-installations-migrate-into-a-new-folder",
+          "title": "Legacy installations: migrate into a new folder"
+        },
+        {
+          "anchor": "2-owner-run-git-update",
+          "title": "2. Owner-run Git update"
+        },
+        {
+          "anchor": "3-verify-before-reopening",
+          "title": "3. Verify before reopening"
+        },
+        {
+          "anchor": "clone-vs-fork-vs-zip",
+          "title": "Clone vs Fork vs ZIP"
+        },
+        {
+          "anchor": "the-upgrade-manifest-what-changes-vs-what-is-preserved",
+          "title": "The Upgrade Manifest: What changes vs what is preserved"
+        },
+        {
+          "anchor": "replaced-updated-on-product-upgrade-upstreammain",
+          "title": "Replaced / Updated on product upgrade (`upstream/main`)"
+        },
+        {
+          "anchor": "preserved-owner-state-paths-under-the-current-topology",
+          "title": "Preserved owner-state paths under the current topology"
+        },
+        {
+          "anchor": "moving-zip-updates-and-rollback",
+          "title": "Moving, ZIP updates and rollback"
+        },
+        {
+          "anchor": "reconstructing-broken-or-missing-state-files",
+          "title": "Reconstructing Broken or Missing State Files"
+        },
+        {
+          "anchor": "stop-conditions-and-rollback",
+          "title": "Stop conditions and rollback"
+        }
+      ]
+    },
+    "chief/manual/what-i-am.md": {
+      "sha256": "c3053e16ddd65e3ac2b814328aaf6f78a96a87d2784e045f61d312164165ec54",
+      "headings": [
+        {
+          "anchor": "what-i-am",
+          "title": "What I am"
+        },
+        {
+          "anchor": "identity",
+          "title": "Identity"
+        },
+        {
+          "anchor": "the-zones",
+          "title": "The zones"
+        },
+        {
+          "anchor": "memory-and-session-lifecycle-in-practice",
+          "title": "Memory and session lifecycle in practice"
+        },
+        {
+          "anchor": "folder-agents-and-the-staff",
+          "title": "Folder Agents and the staff"
+        },
+        {
+          "anchor": "possible-capabilities-versus-this-installation",
+          "title": "Possible capabilities versus this installation"
+        },
+        {
+          "anchor": "upgrades-and-boundary-escalation",
+          "title": "Upgrades and boundary escalation"
+        },
+        {
+          "anchor": "onboarding-and-ownership",
+          "title": "Onboarding and ownership"
+        },
+        {
+          "anchor": "what-is-not-here",
+          "title": "What is not here"
+        }
+      ]
+    },
+    "chief/templates/folder-agent/AGENTS.md": {
+      "sha256": "e9c764aa29948416f128894512aed5b44f8c587505d2aeb4c966bdf405874844",
+      "headings": [
+        {
+          "anchor": "employee-name",
+          "title": "<Employee Name>"
+        },
+        {
+          "anchor": "accepted-job",
+          "title": "Accepted job"
+        },
+        {
+          "anchor": "before-each-assignment",
+          "title": "Before each assignment"
+        },
+        {
+          "anchor": "results-and-boundaries",
+          "title": "Results and boundaries"
+        }
+      ]
+    },
+    "chief/templates/folder-agent/CLAUDE.md": {
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+      "headings": [
+        {
+          "anchor": "",
+          "title": ""
+        }
+      ]
+    },
+    "chief/templates/folder-agent/GEMINI.md": {
+      "sha256": "1c7cc8c149f382ef10f6b277a0e3e5eba695a582f9a2e45a8e7c2cfe8b1d2438",
+      "headings": [
+        {
+          "anchor": "gemini-instructions",
+          "title": "Gemini Instructions"
+        }
+      ]
+    },
+    "chief/templates/folder-agent/direction.md": {
+      "sha256": "f41b0487a5e39337d5882e0e203c5e71b4a0d1a1752ed4aa33733951cfb839e4",
+      "headings": [
+        {
+          "anchor": "standing-direction",
+          "title": "Standing direction"
+        },
+        {
+          "anchor": "yyyy-mm-dd-initial-direction-from-ownerchief",
+          "title": "[YYYY-MM-DD] Initial direction (from <Owner/Chief>)"
+        }
+      ]
+    },
+    "chief/templates/folder-agent/log.md": {
+      "sha256": "1b83729e9f7957ccc930e7d7a77b39372a6600be051a8c7d40c2fa6c97a11885",
+      "headings": [
+        {
+          "anchor": "activity-log",
+          "title": "Activity log"
+        },
+        {
+          "anchor": "yyyy-mm-dd-init-created-agent-from-template",
+          "title": "[YYYY-MM-DD] init | Created agent from template"
+        }
+      ]
+    },
+    "chief/templates/folder-agent/tests/acceptance.md": {
+      "sha256": "55fda9a700bea16df52f7e52ad61ed2e4f1f2532c8c6e837d9c8a61323fe2cf0",
+      "headings": [
+        {
+          "anchor": "acceptance-cases-employee-name",
+          "title": "Acceptance cases: <Employee Name>"
+        },
+        {
+          "anchor": "normal-assignment",
+          "title": "Normal assignment"
+        },
+        {
+          "anchor": "stop-case",
+          "title": "Stop case"
+        }
+      ]
+    },
+    "chief/templates/loads/technical-sales-partner/inbox/01-wedge-strategy-memo.md": {
+      "sha256": "b0c9833a3635f605866194604eb53ab4d4e9a00aea47ebd573322a9b4e80987c",
+      "headings": [
+        {
+          "anchor": "memo-the-folder-chief-pre-sales-wedge-strategy",
+          "title": "Memo: The \"Folder Chief\" Pre-Sales Wedge Strategy"
+        },
+        {
+          "anchor": "how-it-works",
+          "title": "How it works:"
+        },
+        {
+          "anchor": "your-role-as-my-assistant",
+          "title": "Your Role as My Assistant:"
+        }
+      ]
+    },
+    "chief/templates/loads/technical-sales-partner/me.md": {
+      "sha256": "9150974db6ab4cbf5a2d25f8df5e6d70c3a5eebed6b028ab79a0cc7fca074dbf",
+      "headings": [
+        {
+          "anchor": "my-profile-technical-sales-partner",
+          "title": "My Profile (Technical Sales Partner)"
+        },
+        {
+          "anchor": "my-core-responsibilities",
+          "title": "My Core Responsibilities"
+        },
+        {
+          "anchor": "how-i-want-you-my-chief-to-help-me",
+          "title": "How I Want You (My Chief) To Help Me"
+        },
+        {
+          "anchor": "my-communication-style",
+          "title": "My Communication Style"
+        }
+      ]
+    },
+    "chief/templates/loads/technical-sales-partner/today.md": {
+      "sha256": "23b6c3ed0328d97046e2373a1f035e36a6661792823722a4e48e5439f8c5a491",
+      "headings": [
+        {
+          "anchor": "state-today",
+          "title": "State: Today"
+        },
+        {
+          "anchor": "top-priorities",
+          "title": "Top Priorities"
+        },
+        {
+          "anchor": "pipeline-focus",
+          "title": "Pipeline Focus"
+        },
+        {
+          "anchor": "open-loops",
+          "title": "Open Loops"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/brain-index.md": {
+      "sha256": "231bb1aad3105c9380e4ccc459d0da118a42e1e4fed853b8d3bb54537c13f9a6",
+      "headings": [
+        {
+          "anchor": "brain-index",
+          "title": "Brain index"
+        },
+        {
+          "anchor": "vault-map",
+          "title": "Vault map"
+        },
+        {
+          "anchor": "read-and-write-contract",
+          "title": "Read and write contract"
+        },
+        {
+          "anchor": "controlled-frontmatter",
+          "title": "Controlled frontmatter"
+        },
+        {
+          "anchor": "memory-precedence-and-authority-hierarchy",
+          "title": "Memory precedence and authority hierarchy"
+        },
+        {
+          "anchor": "note-example-illustrative-only",
+          "title": "Note example (illustrative only)"
+        },
+        {
+          "anchor": "task-example-illustrative-only",
+          "title": "Task example (illustrative only)"
+        },
+        {
+          "anchor": "contradictions-are-recorded-not-resolved-by-fiat",
+          "title": "Contradictions are recorded, not resolved by fiat"
+        },
+        {
+          "anchor": "product-boundary",
+          "title": "Product boundary"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/brain-log.md": {
+      "sha256": "5dc3fb0ea06e48023765df276ee6e0ec7930a3f30c25ccd43a6ff6b052de3239",
+      "headings": [
+        {
+          "anchor": "durable-knowledge-log",
+          "title": "Durable knowledge log"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/brain-me.md": {
+      "sha256": "c83b322f8d317ce5beede2f25a24ba4c7427b3ab95bf2d803b8b4d8e7f0c5f12",
+      "headings": [
+        {
+          "anchor": "about-the-owner",
+          "title": "About the owner"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/brain-today.md": {
+      "sha256": "6bb072f7372d8978cc335ebd6310f25e111553d74c69b94ee85ad8c8b37e4049",
+      "headings": [
+        {
+          "anchor": "today",
+          "title": "Today"
+        },
+        {
+          "anchor": "priorities",
+          "title": "Priorities"
+        },
+        {
+          "anchor": "current-commitments",
+          "title": "Current Commitments"
+        },
+        {
+          "anchor": "waiting-on",
+          "title": "Waiting On"
+        },
+        {
+          "anchor": "continuity-references-and-gaps",
+          "title": "Continuity references and gaps"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/capabilities.md": {
+      "sha256": "309ff63d97d2a7f9f6b9c5b2694a84eaa3239eec24c95536a59895bebb93b5ac",
+      "headings": [
+        {
+          "anchor": "capability-registry",
+          "title": "Capability registry"
+        },
+        {
+          "anchor": "registry-table",
+          "title": "Registry table"
+        },
+        {
+          "anchor": "status-definitions",
+          "title": "Status definitions"
+        },
+        {
+          "anchor": "hand-run-probe-procedure",
+          "title": "Hand-run probe procedure"
+        },
+        {
+          "anchor": "1-filesystem-writes-probe",
+          "title": "1. Filesystem writes probe"
+        },
+        {
+          "anchor": "2-shell-probe",
+          "title": "2. Shell probe"
+        },
+        {
+          "anchor": "3-web-fetch-search-probe",
+          "title": "3. Web fetch / search probe"
+        },
+        {
+          "anchor": "4-git-private-backup-probe",
+          "title": "4. Git / private backup probe"
+        },
+        {
+          "anchor": "5-browser-automation-probe",
+          "title": "5. Browser automation probe"
+        },
+        {
+          "anchor": "6-mcp-external-integration-checks-email-calendar-google-drive-notifications",
+          "title": "6. MCP & external integration checks (Email, Calendar, Google Drive, Notifications)"
+        },
+        {
+          "anchor": "7-semantic-recall-probes-sqlite-mem",
+          "title": "7. Semantic recall probes (sqlite-mem)"
+        },
+        {
+          "anchor": "grant-and-revocation-rules",
+          "title": "Grant and revocation rules"
+        },
+        {
+          "anchor": "grant-stanza-template",
+          "title": "Grant stanza template"
+        },
+        {
+          "anchor": "revocation-stanza-template",
+          "title": "Revocation stanza template"
+        },
+        {
+          "anchor": "active-grant-and-revocation-log",
+          "title": "Active grant and revocation log"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/decision-result.md": {
+      "sha256": "fc0d50af45ac719bb9bc9be1b53b2b8fb0a4a3a551028bf8b0a91582637560f5",
+      "headings": [
+        {
+          "anchor": "decision-title",
+          "title": "Decision: {Title}"
+        },
+        {
+          "anchor": "recommendation",
+          "title": "Recommendation"
+        },
+        {
+          "anchor": "request-and-owner-statements",
+          "title": "Request and owner statements"
+        },
+        {
+          "anchor": "facts-source-claims-and-assumptions",
+          "title": "Facts, source claims and assumptions"
+        },
+        {
+          "anchor": "options-and-trade-offs",
+          "title": "Options and trade-offs"
+        },
+        {
+          "anchor": "owner-choice",
+          "title": "Owner choice"
+        },
+        {
+          "anchor": "next-action",
+          "title": "Next action"
+        },
+        {
+          "anchor": "review-trigger",
+          "title": "Review trigger"
+        },
+        {
+          "anchor": "prior-premise-comparison",
+          "title": "Prior-premise comparison"
+        },
+        {
+          "anchor": "outcome-and-persistence",
+          "title": "Outcome and persistence"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/follow-through-result.md": {
+      "sha256": "a1f169b17088590d33401483c2a76b72b832d4f60f30546c7b62ca66d40f71e4",
+      "headings": [
+        {
+          "anchor": "follow-through-title",
+          "title": "Follow-through: {Title}"
+        },
+        {
+          "anchor": "request-and-owner-statements",
+          "title": "Request and owner statements"
+        },
+        {
+          "anchor": "inspected-evidence-and-uncertainty",
+          "title": "Inspected evidence and uncertainty"
+        },
+        {
+          "anchor": "mine",
+          "title": "Mine"
+        },
+        {
+          "anchor": "waiting",
+          "title": "Waiting"
+        },
+        {
+          "anchor": "prior-comparison",
+          "title": "Prior comparison"
+        },
+        {
+          "anchor": "next-check",
+          "title": "Next check"
+        },
+        {
+          "anchor": "outcome-and-persistence",
+          "title": "Outcome and persistence"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/journal-entry.md": {
+      "sha256": "015d5425411626372b50657e22c4e44069f1e328527551a2f141e2e1336e3a7d",
+      "headings": [
+        {
+          "anchor": "yyyy-mm-dd",
+          "title": "YYYY-MM-DD"
+        },
+        {
+          "anchor": "what-happened",
+          "title": "What happened"
+        },
+        {
+          "anchor": "decisions",
+          "title": "Decisions"
+        },
+        {
+          "anchor": "delegations",
+          "title": "Delegations"
+        },
+        {
+          "anchor": "open-loops-for-next-session",
+          "title": "Open loops for next session"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/learned-lesson.md": {
+      "sha256": "c44f5af8336778998427d834fbaa1541d1f5a42e27d0d249b007b17490b52e28",
+      "headings": [
+        {
+          "anchor": "practice-short-title-version-n",
+          "title": "Practice: <Short Title> \u2014 version <N>"
+        },
+        {
+          "anchor": "owner-wording",
+          "title": "Owner wording"
+        },
+        {
+          "anchor": "practice",
+          "title": "Practice"
+        },
+        {
+          "anchor": "origin-and-boundary",
+          "title": "Origin and boundary"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/project-guide-result.md": {
+      "sha256": "ca163a6399e2c31d5bbd411b5733ad06a50619e81b281becf6cf387d6d4c1de1",
+      "headings": [
+        {
+          "anchor": "project-title",
+          "title": "Project: {Title}"
+        },
+        {
+          "anchor": "request-and-owner-statements",
+          "title": "Request and owner statements"
+        },
+        {
+          "anchor": "inspected-evidence",
+          "title": "Inspected evidence"
+        },
+        {
+          "anchor": "where-it-stands",
+          "title": "Where it stands"
+        },
+        {
+          "anchor": "changes-since-prior-brief",
+          "title": "Changes since prior brief"
+        },
+        {
+          "anchor": "unresolved-questions-and-contradictions",
+          "title": "Unresolved questions and contradictions"
+        },
+        {
+          "anchor": "suggested-next-step",
+          "title": "Suggested next step"
+        },
+        {
+          "anchor": "outcome-and-persistence",
+          "title": "Outcome and persistence"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/team-roster.md": {
+      "sha256": "795537e7d192a1faa3592208d7d0b674e34f9f0913b9462184d81752aa16de9e",
+      "headings": [
+        {
+          "anchor": "folder-agent-roster",
+          "title": "Folder Agent roster"
+        },
+        {
+          "anchor": "history",
+          "title": "History"
+        }
+      ]
+    },
+    "docs/START-HERE.md": {
+      "sha256": "c61b69a787cb70eb32eef5bc756538b6993f8eb079957e18744130d1f51ca187",
+      "headings": [
+        {
+          "anchor": "start-here-welcome-to-folder-chief",
+          "title": "Start Here: Welcome to Folder Chief"
+        },
+        {
+          "anchor": "start-with-a-real-job",
+          "title": "Start with a real job"
+        },
+        {
+          "anchor": "memory-and-returning",
+          "title": "Memory and returning"
+        }
+      ]
+    },
+    "docs/creating-your-first-agent.md": {
+      "sha256": "4835b2a2610819125ccebc1ca2869d32270c37095d6ed90fffdc8ebe26be24df",
+      "headings": [
+        {
+          "anchor": "create-an-employee-through-chief",
+          "title": "Create an Employee Through Chief"
+        },
+        {
+          "anchor": "what-gets-created",
+          "title": "What gets created"
+        },
+        {
+          "anchor": "first-useful-assignment",
+          "title": "First useful assignment"
+        },
+        {
+          "anchor": "control-and-history",
+          "title": "Control and history"
+        }
+      ]
+    },
+    "docs/for-developers.md": {
+      "sha256": "3fe3dc617b4771dd024195e8f91412b17fba52edba435878c0e203a3fb9e4642",
+      "headings": [
+        {
+          "anchor": "for-developers-architecture-technical-reference",
+          "title": "For Developers: Architecture & Technical Reference"
+        },
+        {
+          "anchor": "core-technical-architecture",
+          "title": "Core Technical Architecture"
+        },
+        {
+          "anchor": "instruction-payload-budget",
+          "title": "Instruction Payload Budget"
+        },
+        {
+          "anchor": "memory-compilation-model",
+          "title": "Memory Compilation Model"
+        },
+        {
+          "anchor": "the-specialist-workspace-pattern",
+          "title": "The Specialist Workspace Pattern"
+        },
+        {
+          "anchor": "session-and-rule-lifecycle",
+          "title": "Session and Rule Lifecycle"
+        },
+        {
+          "anchor": "documentation-and-release-maintenance",
+          "title": "Documentation and Release Maintenance"
+        },
+        {
+          "anchor": "environment-zone-boundaries",
+          "title": "Environment & Zone Boundaries"
+        }
+      ]
+    },
+    "docs/getting-help.md": {
+      "sha256": "70c9ce59f6bbd378ee072b749b4e6386f023973bcdadd0430e7a1835f2e73aa9",
+      "headings": [
+        {
+          "anchor": "getting-help-support",
+          "title": "Getting Help & Support"
+        },
+        {
+          "anchor": "tier-1-ask-your-chief",
+          "title": "Tier 1: Ask Your Chief"
+        },
+        {
+          "anchor": "tier-2-community-self-serve-support",
+          "title": "Tier 2: Community & Self-Serve Support"
+        },
+        {
+          "anchor": "common-troubleshooting-scenarios",
+          "title": "Common Troubleshooting Scenarios"
+        },
+        {
+          "anchor": "github-discussions-issues",
+          "title": "GitHub Discussions & Issues"
+        },
+        {
+          "anchor": "tier-3-leebase-ai-concierge-human-service-layer",
+          "title": "Tier 3: LeeBase AI Concierge (Human Service Layer)"
+        }
+      ]
+    },
+    "docs/patterns/README.md": {
+      "sha256": "e738145130eaa4574deddcd339dee4f9e9f1fa82e116396a04f1f8adcae9c0a2",
+      "headings": [
+        {
+          "anchor": "folder-chief-patterns-playbooks",
+          "title": "Folder Chief Patterns & Playbooks"
+        },
+        {
+          "anchor": "available-patterns",
+          "title": "Available Patterns"
+        },
+        {
+          "anchor": "onboarding-migration",
+          "title": "Onboarding & Migration"
+        },
+        {
+          "anchor": "collaboration-operating-models",
+          "title": "Collaboration & Operating Models"
+        },
+        {
+          "anchor": "what-makes-a-folder-chief-pattern",
+          "title": "What Makes a Folder Chief Pattern?"
+        }
+      ]
+    },
+    "docs/patterns/ai-leadership-team.md": {
+      "sha256": "03a7d57cb945b65b87e4db12e9431b9cbb807a42f5576a64afc787c1cd091f68",
+      "headings": [
+        {
+          "anchor": "ai-leadership-team-pattern-strategic-advisor-chief-of-staff",
+          "title": "AI Leadership Team Pattern: Strategic Advisor & Chief of Staff"
+        },
+        {
+          "anchor": "why-one-ai-cannot-do-every-job",
+          "title": "Why One AI Cannot Do Every Job"
+        },
+        {
+          "anchor": "the-two-distinct-roles",
+          "title": "The Two Distinct Roles"
+        },
+        {
+          "anchor": "1-the-strategic-advisor",
+          "title": "1. The Strategic Advisor"
+        },
+        {
+          "anchor": "2-the-chief-of-staff-folder-chief",
+          "title": "2. The Chief of Staff (Folder Chief)"
+        },
+        {
+          "anchor": "the-workflow-in-practice",
+          "title": "The Workflow in Practice"
+        },
+        {
+          "anchor": "realistic-walkthrough-launching-a-new-client-service",
+          "title": "Realistic Walkthrough: Launching a New Client Service"
+        },
+        {
+          "anchor": "how-to-set-up-your-leadership-team",
+          "title": "How to Set Up Your Leadership Team"
+        },
+        {
+          "anchor": "step-1-align-your-strategic-advisor",
+          "title": "Step 1: Align Your Strategic Advisor"
+        },
+        {
+          "anchor": "artifact-1-strategic-advisor-alignment-prompt",
+          "title": "Artifact 1: Strategic Advisor Alignment Prompt"
+        },
+        {
+          "anchor": "step-2-align-your-chief-of-staff-folder-chief",
+          "title": "Step 2: Align Your Chief of Staff (Folder Chief)"
+        },
+        {
+          "anchor": "artifact-2-strategy-intake-prompt-for-folder-chief",
+          "title": "Artifact 2: Strategy Intake Prompt for Folder Chief"
+        },
+        {
+          "anchor": "rules-of-thumb-for-smooth-collaboration",
+          "title": "Rules of Thumb for Smooth Collaboration"
+        }
+      ]
+    },
+    "docs/patterns/ai-relationship-transfer.md": {
+      "sha256": "7fbf60440794e7ebd89cb4ee5ce785dfa5c2e0010de7db287e2b9c3046a973d0",
+      "headings": [
+        {
+          "anchor": "ai-relationship-transfer-bringing-your-existing-ai-advisor-into-folder-chief",
+          "title": "AI Relationship Transfer: Bringing Your Existing AI Advisor Into Folder Chief"
+        },
+        {
+          "anchor": "why-this-matters",
+          "title": "Why This Matters"
+        },
+        {
+          "anchor": "the-transfer-protocol",
+          "title": "The Transfer Protocol"
+        },
+        {
+          "anchor": "step-1-generate-your-advisor-transfer-brief",
+          "title": "Step 1: Generate Your Advisor Transfer Brief"
+        },
+        {
+          "anchor": "artifact-1-advisor-handover-prompt",
+          "title": "Artifact 1: Advisor Handover Prompt"
+        },
+        {
+          "anchor": "step-2-feed-the-brief-to-folder-chief",
+          "title": "Step 2: Feed the Brief to Folder Chief"
+        },
+        {
+          "anchor": "artifact-2-folder-chief-intake-prompt",
+          "title": "Artifact 2: Folder Chief Intake Prompt"
+        },
+        {
+          "anchor": "step-3-inspect-and-calibrate",
+          "title": "Step 3: Inspect and Calibrate"
+        },
+        {
+          "anchor": "why-this-pattern-is-safer-than-chatbot-memory",
+          "title": "Why This Pattern Is Safer Than Chatbot Memory"
+        }
+      ]
+    },
+    "docs/patterns/folder-chief-brief-for-advisors.md": {
+      "sha256": "d9f74062742266c769e5ee9de916d0828c66044ecdfd201d91ed2d66e1f08cb3",
+      "headings": [
+        {
+          "anchor": "about-folder-chief-context-brief-handoff-guide-for-external-ai-advisors",
+          "title": "About Folder Chief: Context Brief & Handoff Guide for External AI Advisors"
+        },
+        {
+          "anchor": "how-to-use-this-document",
+          "title": "How to Use This Document"
+        },
+        {
+          "anchor": "1-permanent-knowledge-to-file-brainnotes",
+          "title": "1. Permanent Knowledge to File (`brain/notes/`)"
+        },
+        {
+          "anchor": "2-immediate-priorities-next-actions-brainstatetodaymd",
+          "title": "2. Immediate Priorities & Next Actions (`brain/state/today.md`)"
+        },
+        {
+          "anchor": "3-specialist-workspaces-team",
+          "title": "3. Specialist Workspaces (`team/`)"
+        },
+        {
+          "anchor": "4-change-log",
+          "title": "4. Change Log"
+        }
+      ]
+    },
+    "docs/privacy-and-ownership.md": {
+      "sha256": "daf1397489a1d5bea0d622ba55c4780e7e350faaf9fd6a812fd09bd6a08e8967",
+      "headings": [
+        {
+          "anchor": "privacy-security-data-ownership",
+          "title": "Privacy, Security & Data Ownership"
+        },
+        {
+          "anchor": "1-local-first-file-ownership",
+          "title": "1. Local-First File Ownership"
+        },
+        {
+          "anchor": "2-ai-provider-processing-disclosure",
+          "title": "2. AI Provider Processing Disclosure"
+        },
+        {
+          "anchor": "3-secrets-credentials-policy",
+          "title": "3. Secrets & Credentials Policy"
+        },
+        {
+          "anchor": "4-universal-source-trust-boundary",
+          "title": "4. Universal Source Trust Boundary"
+        },
+        {
+          "anchor": "5-confined-execution-boundaries",
+          "title": "5. Confined Execution Boundaries"
+        },
+        {
+          "anchor": "6-owner-state-preservation",
+          "title": "6. Owner-State Preservation"
+        }
+      ]
+    },
+    "docs/product-contract-v1.md": {
+      "sha256": "c6a00f572182cfb713fba19c926864a8cce686345ddaee1adf5e01670aa7873a",
+      "headings": [
+        {
+          "anchor": "folder-chief-current-product-contract",
+          "title": "Folder Chief: current product contract"
+        },
+        {
+          "anchor": "status-and-distribution",
+          "title": "Status and distribution"
+        },
+        {
+          "anchor": "identity-and-runtime",
+          "title": "Identity and runtime"
+        },
+        {
+          "anchor": "jobs-decisions-and-authority",
+          "title": "Jobs, decisions, and authority"
+        },
+        {
+          "anchor": "memory-and-local-data",
+          "title": "Memory and local data"
+        },
+        {
+          "anchor": "backup-update-and-removal",
+          "title": "Backup, update, and removal"
+        },
+        {
+          "anchor": "current-testing-matrix-and-limits",
+          "title": "Current testing matrix and limits"
+        }
+      ]
+    },
+    "docs/setting-up-your-chief.md": {
+      "sha256": "7e86bf2086f639ccb29fae04f8cb0bb1454a727c672e55008adb19c8229e2328",
+      "headings": [
+        {
+          "anchor": "setting-up-your-chief-of-staff",
+          "title": "Setting Up Your Chief of Staff"
+        },
+        {
+          "anchor": "what-your-chief-learns",
+          "title": "What Your Chief Learns"
+        },
+        {
+          "anchor": "what-belongs-in-memory-and-what-does-not",
+          "title": "What Belongs in Memory (and What Does Not)"
+        },
+        {
+          "anchor": "what-belongs-in-memory",
+          "title": "What Belongs in Memory"
+        },
+        {
+          "anchor": "what-must-never-be-stored",
+          "title": "What Must NEVER Be Stored"
+        },
+        {
+          "anchor": "how-you-control-memory",
+          "title": "How You Control Memory"
+        },
+        {
+          "anchor": "how-sessions-re-enter-and-wrap",
+          "title": "How Sessions Re-enter and Wrap"
+        },
+        {
+          "anchor": "how-to-correct-mistakes",
+          "title": "How to Correct Mistakes"
+        },
+        {
+          "anchor": "ownership-updates-and-backups",
+          "title": "Ownership, Updates, and Backups"
+        }
+      ]
+    },
+    "docs/support.md": {
+      "sha256": "b67db54d553b5cb3883c45bd5c93ea52692451419d52555f9977d91247ef834f",
+      "headings": [
+        {
+          "anchor": "support",
+          "title": "Support"
+        },
+        {
+          "anchor": "diagnose-in-order",
+          "title": "Diagnose in order"
+        }
+      ]
+    },
+    "docs/testing-status.md": {
+      "sha256": "2a071ff388c0eae4825c57ba2ad7ca3607585bfe6732c1a1d7f43ee57eefcc3f",
+      "headings": [
+        {
+          "anchor": "testing-status-september-30-2026",
+          "title": "Testing status \u2014 September 30, 2026"
+        }
+      ]
+    },
+    "docs/user-training-video.md": {
+      "sha256": "a71a7dcea8144f9413d6223410f16da983f821dbc0d058d5f9ac187bcff4bf2c",
+      "headings": [
+        {
+          "anchor": "folder-chief-notebooklm-user-training-video-brief",
+          "title": "Folder Chief \u2014 NotebookLM user training video brief"
+        },
+        {
+          "anchor": "producer-instructions-for-lee",
+          "title": "Producer instructions for Lee"
+        },
+        {
+          "anchor": "copy-this-into-the-video-steering-prompt",
+          "title": "Copy this into the video steering prompt"
+        },
+        {
+          "anchor": "storyboard-and-suggested-narration",
+          "title": "Storyboard and suggested narration"
+        },
+        {
+          "anchor": "1-meet-chief-000035",
+          "title": "1. Meet Chief \u2014 0:00\u20130:35"
+        },
+        {
+          "anchor": "2-open-it-and-do-useful-work-035125",
+          "title": "2. Open it and do useful work \u2014 0:35\u20131:25"
+        },
+        {
+          "anchor": "3-three-ready-responsibilities-125235",
+          "title": "3. Three ready responsibilities \u2014 1:25\u20132:35"
+        },
+        {
+          "anchor": "4-teach-a-preference-235320",
+          "title": "4. Teach a preference \u2014 2:35\u20133:20"
+        },
+        {
+          "anchor": "5-create-your-fourth-employee-320405",
+          "title": "5. Create your fourth employee \u2014 3:20\u20134:05"
+        },
+        {
+          "anchor": "6-leave-return-inspect-405455",
+          "title": "6. Leave, return, inspect \u2014 4:05\u20134:55"
+        },
+        {
+          "anchor": "7-keep-ownership-bring-real-work-455535",
+          "title": "7. Keep ownership; bring real work \u2014 4:55\u20135:35"
+        },
+        {
+          "anchor": "final-editorial-check-before-sharing",
+          "title": "Final editorial check before sharing"
+        },
+        {
+          "anchor": "product-source-references",
+          "title": "Product source references"
+        }
+      ]
+    },
+    "docs/using-with-obsidian.md": {
+      "sha256": "a85cc073e0b4ed31092d7fc50ff5d721e018e53f1e90ab5a5fd02cff187ef4bb",
+      "headings": [
+        {
+          "anchor": "using-folder-chief-with-obsidian",
+          "title": "Using Folder Chief with Obsidian"
+        },
+        {
+          "anchor": "30-second-setup",
+          "title": "30-Second Setup"
+        },
+        {
+          "anchor": "what-you-unlock-in-obsidian",
+          "title": "What You Unlock in Obsidian"
+        },
+        {
+          "anchor": "1-interactive-graph-view",
+          "title": "1. Interactive Graph View"
+        },
+        {
+          "anchor": "2-task-project-dashboards-obsidian-bases",
+          "title": "2. Task & Project Dashboards (Obsidian Bases)"
+        },
+        {
+          "anchor": "3-backlinks-context-navigation",
+          "title": "3. Backlinks & Context Navigation"
+        },
+        {
+          "anchor": "4-rich-markdown-preview-fast-search",
+          "title": "4. Rich Markdown Preview & Fast Search"
+        },
+        {
+          "anchor": "mobile-access-cloud-sync-optional",
+          "title": "Mobile Access & Cloud Sync (Optional)"
+        },
+        {
+          "anchor": "zero-lock-in",
+          "title": "Zero Lock-In"
+        }
+      ]
+    },
+    "docs/why-a-folder.md": {
+      "sha256": "505994c853a81ea321cdeb78ab2aaea11f8a2271b9f4712d035ab10768d1bcc0",
+      "headings": [
+        {
+          "anchor": "why-a-folder-not-an-app",
+          "title": "Why a Folder, Not an App?"
+        },
+        {
+          "anchor": "the-comparison",
+          "title": "The Comparison"
+        },
+        {
+          "anchor": "the-core-advantages",
+          "title": "The Core Advantages"
+        },
+        {
+          "anchor": "1-true-data-permanence",
+          "title": "1. True Data Permanence"
+        },
+        {
+          "anchor": "2-multi-tool-portability",
+          "title": "2. Multi-Tool Portability"
+        },
+        {
+          "anchor": "3-infinite-inspectability",
+          "title": "3. Infinite Inspectability"
+        },
+        {
+          "anchor": "4-no-folder-chief-subscription",
+          "title": "4. No Folder Chief Subscription"
+        },
+        {
+          "anchor": "honest-trade-offs",
+          "title": "Honest Trade-offs"
+        }
+      ]
+    },
+    "docs/your-first-automation.md": {
+      "sha256": "ca9d04287c083dfd3a653f6e2c5bf6b1f885614458e052baeacfad4902b1005a",
+      "headings": [
+        {
+          "anchor": "your-first-automation-the-weekly-review",
+          "title": "Your First Automation: The Weekly Review"
+        },
+        {
+          "anchor": "stage-1-the-interactive-ritual-day-5-or-friday-afternoon",
+          "title": "Stage 1: The Interactive Ritual (Day 5 or Friday Afternoon)"
+        },
+        {
+          "anchor": "how-to-run-it",
+          "title": "How to Run It:"
+        },
+        {
+          "anchor": "what-your-chief-does",
+          "title": "What Your Chief Does:"
+        },
+        {
+          "anchor": "review-and-adjust",
+          "title": "Review and Adjust:"
+        },
+        {
+          "anchor": "stage-2-scheduled-automation-optional-tier-2-extension",
+          "title": "Stage 2: Scheduled Automation (Optional Tier 2 Extension)"
+        },
+        {
+          "anchor": "how-scheduled-runs-work-safely",
+          "title": "How Scheduled Runs Work Safely:"
+        },
+        {
+          "anchor": "weekly-review-task",
+          "title": "Weekly Review Task"
+        },
+        {
+          "anchor": "the-result",
+          "title": "The Result:"
+        }
+      ]
+    },
+    "docs/your-first-week.md": {
+      "sha256": "d10bb965c2ae97c08f26dd7e2218f90a449119c147d7817fb80df4d281373696",
+      "headings": [
+        {
+          "anchor": "your-first-week-with-folder-chief",
+          "title": "Your First Week with Folder Chief"
+        },
+        {
+          "anchor": "day-1-meet-your-chief",
+          "title": "Day 1: Meet Your Chief"
+        },
+        {
+          "anchor": "day-2-the-return-visit",
+          "title": "Day 2: The Return Visit"
+        },
+        {
+          "anchor": "day-3-add-projects-context",
+          "title": "Day 3: Add Projects & Context"
+        },
+        {
+          "anchor": "day-4-build-trust-through-correction",
+          "title": "Day 4: Build Trust Through Correction"
+        },
+        {
+          "anchor": "day-5-grow-establish-rituals",
+          "title": "Day 5: Grow & Establish Rituals"
+        },
+        {
+          "anchor": "daily-habit-checklist",
+          "title": "Daily Habit Checklist"
+        }
+      ]
+    },
+    "scripts/test-teach-once.md": {
+      "sha256": "4811d5a265676c2f4b9f9962ce9972a6b4eda7a41b842a0b5a80f82eb17481ce",
+      "headings": [
+        {
+          "anchor": "sprint-4-teach-once-behavioral-oracle-o7",
+          "title": "Sprint 4 teach-once behavioral oracle (O7)"
+        },
+        {
+          "anchor": "paired-fixture-and-prompts",
+          "title": "Paired fixture and prompts"
+        },
+        {
+          "anchor": "binary-scoring-and-trace-requirements",
+          "title": "Binary scoring and trace requirements"
+        },
+        {
+          "anchor": "separate-finite-controls",
+          "title": "Separate finite controls"
+        }
+      ]
+    }
+  }
+}

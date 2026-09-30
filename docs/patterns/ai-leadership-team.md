@@ -58,7 +58,7 @@ Strategic Clarity & Trade-offs                  Durable Execution & Memory
   - Maintaining permanent, dated context in `brain/`.
   - Tracking active commitments, daily priorities, and next actions.
   - Converting approved strategy into concrete task files.
-  - Coordinating bounded specialist workspaces (`team/<name>/`).
+  - Performing accepted bounded specialist roles in the current interactive root session, on demand, with contracts and draft outputs under `team/<name>/`.
   - Ensuring work is verified against evidence before completion.
 
 ---
@@ -95,7 +95,7 @@ Here is how the Strategic Advisor and Folder Chief collaborate across a real str
      - Records the potential recurring proposal need. Under the three-occurrence hiring signal, it proposes a specialist only after the pattern actually recurs and then asks permission before scaffolding.
 
 3. **Execution & Supervision (Folder Chief + Specialists):**
-   - When a prospect asks for a proposal, you run the proposal specialist to draft the document from the approved service note.
+   - When a prospect asks for a proposal, you ask Chief to perform the accepted proposal role in the current interactive root session. Chief rechecks actual access to the approved service note and the agreed checks, then writes a draft in role `work/`; no separate directory invocation or scheduler is required.
    - The Chief verifies the draft against the 4-week milestone schema before handing it to you for final review.
 
 4. **Periodic Strategic Review (with Strategic Advisor):**
@@ -145,7 +145,7 @@ Below is the agreed Strategy & Decision Summary.
 Please perform the following operational intake:
 1. **Record the Decision:** File this strategy in `brain/notes/` under the appropriate domain, linking any relevant sources.
 2. **Update Active State:** Add the key milestones and immediate next actions to `brain/state/today.md` and active task files.
-3. **Identify Recurring Needs:** Record possible recurring work. Propose a specialist workspace only if the recurring-pattern rule and four-question hiring interview are satisfied; never create one without my permission.
+3. **Identify Recurring Needs:** Record possible recurring work. Under the three-occurrence rule, propose a compact bounded role for my acceptance, asking only consequential missing path/check/authority questions; never scaffold without my acceptance. Keep it draft until actual readable scope and normal/stop checks are evidenced. Chief performs accepted roles in this root session on demand, defaulting to read-only inspection and draft outputs or proposed patches in role `work/`, without a scheduler.
 4. **Present the Action Plan:** Show me the concrete next actions you've queued for today and this week.
 
 Here is the Strategy Summary:

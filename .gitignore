@@ -2,6 +2,10 @@
 chief/installed.md
 bin/
 *.db
+*.db-wal
+*.db-shm
+*.db-journal
+!chief/knowledge/product-index.db
 .sqlite-mem/
 .env*
 secrets/
@@ -11,7 +15,10 @@ secrets/
 *.key
 
 # Runtime owner state (untracked in product repository)
+brain/**
 brain/me.md
+brain/*.bak
+brain/*.backup
 brain/index.md
 brain/log.md
 brain/state/**
@@ -27,6 +34,7 @@ chief/learned/**
 journal/**
 
 # Preserve .gitkeep anchor files
+!brain/**/
 !**/.gitkeep
 
 # Harness and editor state
@@ -39,3 +47,7 @@ scratch/
 .claude/worktrees/
 .claude/scheduled_tasks.lock
 ._*
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
