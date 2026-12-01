@@ -19,7 +19,8 @@ placed in `brain/inbox/`.
 | `sources/` | Raw evidence and provenance | Copy or move material here during ingest, then never edit its byte content. |
 | `notes/` | Source-linked, compiled knowledge | Rewrite, correct, or supersede when evidence or the owner's instruction changes. |
 | `state/` | Current operational facts | Keep tasks in `state/tasks/`, commitments in `state/commitments/`, and waiting items in `state/waiting-on/`; do not use it as history. |
-| `me.md` | Owner profile | Owner-owned and editable; do not infer missing fields. |
+| `me.md` | Owner profile, including any practice profile | Owner-owned and editable; do not infer missing fields. |
+| `skills/` | Procedures the owner has taught, one `SKILL.md` each, listed in `skills/index.md` | Create or change only on the owner's direct instruction; keep earlier versions in the skill's `versions/`. See `chief/jobs/skill-builder.md`. |
 | `log.md` | Durable knowledge history | Append ingest, note, correction, supersession, and forget entries. |
 | `dashboards/` | Obsidian Bases views | Configuration only; `dashboards/tasks.base` reads task frontmatter. |
 

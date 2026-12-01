@@ -18,7 +18,11 @@ Choose one of three jobs in the Chief session: decide between options, turn a pr
 
 Try: “Help me decide whether to fix X or ship Y this week. X affects three customers; Y unblocks Friday’s demo. Recommend a choice and save the reasoning.”
 
-For a fourth role, ask Chief in the same conversation. It prepares a compact role with actual scope, access, and checks; it does not start a separate process.
+Four further jobs are available in the same conversation: Coach (say “teach me”; Chief asks about your work and teaches the habits of working with AI while doing a real piece of it with you), Researcher (a sourced memo with every finding labelled Verified, Reported, or Unverified), Advisor (careful help in your own field, working from a practice profile you write; Chief is not a licensed professional), and Skill Builder (your own procedure written down, tested, and followed next time). These were added after the September 30 candidate and have not been through a human pilot.
+
+If you are new to AI, start by saying “teach me”. The [tutorial](tutorial/README.md) has seven short lessons to read alongside.
+
+For a custom role, ask Chief in the same conversation. It prepares a compact role with actual scope, access, and checks; it does not start a separate process.
 
 ## Memory and returning
 

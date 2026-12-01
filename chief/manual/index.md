@@ -26,6 +26,9 @@ verified here. Never turn a guide into a claim of access.
 - **[Capabilities](capabilities/index.md)** — acquirable capabilities overview, maturity tiers,
   secrets rules, and guides for web, shell, git-github, email, calendar, google-drive,
   notifications, scheduled runs, and browser.
+- **[Domain packs](domains/index.md)** — field reference for the Advisor and Researcher jobs:
+  working habits for legal work and a source map for Illinois real estate. A map of where to
+  look, never the source of a rule.
 - **[Folder Agents](agents.md)** — bounded roles, hiring signal, compact owner acceptance, actual
   access/checks, root-session work on demand, safe role outputs, and lifecycle/history.
 - **[Security](security.md)** — governance maturity ladder (Tiers 0–2 and escalation), universal

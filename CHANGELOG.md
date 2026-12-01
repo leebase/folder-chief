@@ -1,3 +1,11 @@
+## Unreleased — after the 2026-09-30 candidate
+
+- Add four jobs routed through Chief: Coach (`chief/jobs/coach.md`), which teaches an owner new to AI during their real work; Researcher (`chief/jobs/researcher.md`); Advisor (`chief/jobs/advisor.md`); and Skill Builder (`chief/jobs/skill-builder.md`), which also offers a skill when a task has recurred three times, with result scaffolds for research and advice, a practice-profile scaffold for `brain/me.md`, and owner-skill scaffolds. Owner skills live in `brain/skills/` as owner data.
+- Add domain packs under `chief/manual/domains/`: working habits for legal work in any place, and a source map for Illinois real estate whose entries were opened and checked on 2026-12-01. Packs point to sources; they state no rule of law.
+- Add the `illinois-real-estate-practice` load, a starting profile with every personal field left for the owner to fill in.
+- Add a seven-lesson hands-on tutorial for people new to AI under `docs/tutorial/`.
+- Evidence: root instruction budget measured, product index rebuilt and verified, existing script tests run. No human pilot and no harness-driven behavioral run of the new jobs has been done.
+
 ## 2026-09-30 — Public testing candidate
 
 - Present Folder Chief as a free AI chief of staff in owner-controlled files, powered by an existing working Claude Code or Codex, with standing jobs, explicit practices, local recall, and history.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "files": {
     ".claude/skills/README.md": {
-      "sha256": "dd5db8a2cfac0d4b931c2b33eb3df5429425249c12204c1218a27cf2aadfff3a",
+      "sha256": "3d83652e5e602e2964567a3c2b44b795c4aca45f336a8db176cca75d948941c1",
       "headings": [
         {
           "anchor": "agent-skills",
@@ -15,6 +15,10 @@
         {
           "anchor": "cross-harness-discovery",
           "title": "Cross-harness discovery"
+        },
+        {
+          "anchor": "product-skills-and-owner-skills",
+          "title": "Product skills and owner skills"
         },
         {
           "anchor": "authoring-rules",
@@ -44,7 +48,7 @@
       ]
     },
     "AGENTS.md": {
-      "sha256": "85e4d7dc1402ab352ea1bf5c208ede23a9832f17cc904362acb3e411cbc66e3e",
+      "sha256": "d115aa62043326237500db931e33b160df3b3c205d64ef02aed52d5a277733b3",
       "headings": [
         {
           "anchor": "folder-chief",
@@ -93,8 +97,12 @@
       ]
     },
     "CHANGELOG.md": {
-      "sha256": "5c52075e8e8bbd33e72027a6a3df26fe353b1447e706cda186a4793f234453c5",
+      "sha256": "48c87ef123574cc1f60bf31ca0a8e0ca567d1ecd3d0b221de8b6c0e299c416f8",
       "headings": [
+        {
+          "anchor": "unreleased-after-the-2026-09-30-candidate",
+          "title": "Unreleased \u2014 after the 2026-09-30 candidate"
+        },
         {
           "anchor": "2026-09-30-public-testing-candidate",
           "title": "2026-09-30 \u2014 Public testing candidate"
@@ -160,7 +168,7 @@
       ]
     },
     "README.md": {
-      "sha256": "615002a604cbfc8f79bc7e2bc5e00a23b31e21192ea913c1d08f4aec4d69883e",
+      "sha256": "bcfb9fafd0a4627b877ae88251612aff70a2744295328c16f27e51ec0899ceab",
       "headings": [
         {
           "anchor": "folder-chief",
@@ -177,6 +185,68 @@
         {
           "anchor": "correct-teach-or-change-roles",
           "title": "Correct, teach, or change roles"
+        }
+      ]
+    },
+    "chief/jobs/advisor.md": {
+      "sha256": "dded815b57ad754ca93591068d2e12d3bbc715be1bf5e70256a8873b711ec87a",
+      "headings": [
+        {
+          "anchor": "job-advisor",
+          "title": "Job: Advisor"
+        },
+        {
+          "anchor": "inputs-and-read-scope",
+          "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "first-use-the-practice-profile",
+          "title": "First use: the practice profile"
+        },
+        {
+          "anchor": "finite-checklist",
+          "title": "Finite checklist"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
+        }
+      ]
+    },
+    "chief/jobs/coach.md": {
+      "sha256": "8015ea93f597bee20d1ac7be2e512b92f4fd0d852163801999a9c0ea916777e7",
+      "headings": [
+        {
+          "anchor": "job-coach",
+          "title": "Job: Coach"
+        },
+        {
+          "anchor": "inputs-and-read-scope",
+          "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "the-first-conversation",
+          "title": "The first conversation"
+        },
+        {
+          "anchor": "six-habits-taught-in-the-work",
+          "title": "Six habits, taught in the work"
+        },
+        {
+          "anchor": "keeping-track",
+          "title": "Keeping track"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
         }
       ]
     },
@@ -240,6 +310,68 @@
         {
           "anchor": "inputs-and-read-scope",
           "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "finite-checklist",
+          "title": "Finite checklist"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
+        }
+      ]
+    },
+    "chief/jobs/researcher.md": {
+      "sha256": "33bbf05b89f12a10aab8c632a204b3375a8c7f57db09725a64b0cb1d0a811f6d",
+      "headings": [
+        {
+          "anchor": "job-researcher",
+          "title": "Job: Researcher"
+        },
+        {
+          "anchor": "inputs-and-read-scope",
+          "title": "Inputs and read scope"
+        },
+        {
+          "anchor": "finite-checklist",
+          "title": "Finite checklist"
+        },
+        {
+          "anchor": "result-standard-and-authority",
+          "title": "Result standard and authority"
+        },
+        {
+          "anchor": "stop-conditions",
+          "title": "Stop conditions"
+        }
+      ]
+    },
+    "chief/jobs/skill-builder.md": {
+      "sha256": "a5504920bbf5183e0517c6f8022fb0364de24f0062adc717ffca3a5691dd3025",
+      "headings": [
+        {
+          "anchor": "job-skill-builder",
+          "title": "Job: Skill Builder"
+        },
+        {
+          "anchor": "which-tool-fits",
+          "title": "Which tool fits"
+        },
+        {
+          "anchor": "where-skills-live",
+          "title": "Where skills live"
+        },
+        {
+          "anchor": "noticing-a-pattern",
+          "title": "Noticing a pattern"
+        },
+        {
+          "anchor": "lifecycle",
+          "title": "Lifecycle"
         },
         {
           "anchor": "finite-checklist",
@@ -401,7 +533,7 @@
       ]
     },
     "chief/manual/brain.md": {
-      "sha256": "3c549a8fb5392859540a39fdc91060f4e93d4a9511ca08f698c0fa5d077839f5",
+      "sha256": "3086276b7f312b9eec7201e3bf0ec80feed1760579505ab04254168d286f1cca",
       "headings": [
         {
           "anchor": "brain-operations",
@@ -964,6 +1096,113 @@
         }
       ]
     },
+    "chief/manual/domains/index.md": {
+      "sha256": "42b659448935a84466e553d7f563cef71d3668d1e29cadffea8465ad1e3f0f91",
+      "headings": [
+        {
+          "anchor": "domain-packs",
+          "title": "Domain packs"
+        },
+        {
+          "anchor": "what-a-pack-is-and-is-not",
+          "title": "What a pack is and is not"
+        },
+        {
+          "anchor": "packs-in-this-folder",
+          "title": "Packs in this folder"
+        },
+        {
+          "anchor": "when-no-pack-matches",
+          "title": "When no pack matches"
+        },
+        {
+          "anchor": "adding-a-pack",
+          "title": "Adding a pack"
+        }
+      ]
+    },
+    "chief/manual/domains/legal-illinois-real-estate.md": {
+      "sha256": "d622043dff3537ddd1fa2b7972cacc93b9e654d246f4a1d96cb769bb817bc729",
+      "headings": [
+        {
+          "anchor": "domain-pack-illinois-real-estate",
+          "title": "Domain pack: Illinois real estate"
+        },
+        {
+          "anchor": "getting-started",
+          "title": "Getting started"
+        },
+        {
+          "anchor": "where-to-look-first",
+          "title": "Where to look first"
+        },
+        {
+          "anchor": "state-statutes",
+          "title": "State statutes"
+        },
+        {
+          "anchor": "local-ordinances",
+          "title": "Local ordinances"
+        },
+        {
+          "anchor": "the-practice-of-law-line-in-illinois",
+          "title": "The practice-of-law line in Illinois"
+        },
+        {
+          "anchor": "not-covered-by-this-pack",
+          "title": "Not covered by this pack"
+        },
+        {
+          "anchor": "how-these-entries-were-checked",
+          "title": "How these entries were checked"
+        }
+      ]
+    },
+    "chief/manual/domains/legal.md": {
+      "sha256": "52d92a446fba61b27811372702160b2cdfe36ce40b3a57591f9f954fe1c20081",
+      "headings": [
+        {
+          "anchor": "domain-pack-legal-work",
+          "title": "Domain pack: legal work"
+        },
+        {
+          "anchor": "what-chief-is-in-legal-work",
+          "title": "What Chief is in legal work"
+        },
+        {
+          "anchor": "three-modes-of-legal-work",
+          "title": "Three modes of legal work"
+        },
+        {
+          "anchor": "the-line-around-practising-law",
+          "title": "The line around practising law"
+        },
+        {
+          "anchor": "sources-in-order-of-authority",
+          "title": "Sources, in order of authority"
+        },
+        {
+          "anchor": "reading-a-legal-document",
+          "title": "Reading a legal document"
+        },
+        {
+          "anchor": "dates-and-deadlines",
+          "title": "Dates and deadlines"
+        },
+        {
+          "anchor": "issue-spotting",
+          "title": "Issue spotting"
+        },
+        {
+          "anchor": "when-to-refer-out",
+          "title": "When to refer out"
+        },
+        {
+          "anchor": "confidentiality",
+          "title": "Confidentiality"
+        }
+      ]
+    },
     "chief/manual/harnesses.md": {
       "sha256": "66f352c72c5492d9a5c604a1a5c35c408528a067e4b9ecbc8535491b349bbaf3",
       "headings": [
@@ -990,7 +1229,7 @@
       ]
     },
     "chief/manual/index.md": {
-      "sha256": "6e64dffbe62aa326952804328573cc71c1b33bce5395ba29d921d4f3d90ebb50",
+      "sha256": "8008963a5241f3911d7362acc5f20723d1b91747cf6e8ba555b5efbf6da207b7",
       "headings": [
         {
           "anchor": "folder-chief-manual",
@@ -1340,6 +1579,60 @@
         }
       ]
     },
+    "chief/templates/loads/illinois-real-estate-practice/me.md": {
+      "sha256": "09536c7117dbe6b094f255d78b3697b7eabe6627d6d8248be5b58bec0c1548c1",
+      "headings": [
+        {
+          "anchor": "about-the-owner",
+          "title": "About the owner"
+        },
+        {
+          "anchor": "how-i-want-chief-to-help",
+          "title": "How I want Chief to help"
+        },
+        {
+          "anchor": "practice-profile",
+          "title": "Practice profile"
+        },
+        {
+          "anchor": "what-i-do",
+          "title": "What I do"
+        },
+        {
+          "anchor": "what-i-do-not-do",
+          "title": "What I do not do"
+        },
+        {
+          "anchor": "when-i-send-work-to-a-licensed-professional",
+          "title": "When I send work to a licensed professional"
+        },
+        {
+          "anchor": "sources-i-trust",
+          "title": "Sources I trust"
+        },
+        {
+          "anchor": "confidentiality",
+          "title": "Confidentiality"
+        }
+      ]
+    },
+    "chief/templates/loads/illinois-real-estate-practice/today.md": {
+      "sha256": "e8ca7ca07016729790728b63e6c77d75bd11af95e7372208e950251ee35fd861",
+      "headings": [
+        {
+          "anchor": "state-today",
+          "title": "State: Today"
+        },
+        {
+          "anchor": "suggested-first-steps",
+          "title": "Suggested first steps"
+        },
+        {
+          "anchor": "open-loops",
+          "title": "Open loops"
+        }
+      ]
+    },
     "chief/templates/loads/technical-sales-partner/inbox/01-wedge-strategy-memo.md": {
       "sha256": "b0c9833a3635f605866194604eb53ab4d4e9a00aea47ebd573322a9b4e80987c",
       "headings": [
@@ -1396,6 +1689,59 @@
         {
           "anchor": "open-loops",
           "title": "Open Loops"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/advice-result.md": {
+      "sha256": "e1c9f17f24d9ec44ce0a2183b08a18e893afca2d54ab3e286d1fdb644cf79524",
+      "headings": [
+        {
+          "anchor": "advice-question-or-document-in-a-few-words",
+          "title": "Advice: {Question or document in a few words}"
+        },
+        {
+          "anchor": "bottom-line",
+          "title": "Bottom line"
+        },
+        {
+          "anchor": "place-and-date",
+          "title": "Place and date"
+        },
+        {
+          "anchor": "scope-check",
+          "title": "Scope check"
+        },
+        {
+          "anchor": "issues-spotted",
+          "title": "Issues spotted"
+        },
+        {
+          "anchor": "findings",
+          "title": "Findings"
+        },
+        {
+          "anchor": "document-notes",
+          "title": "Document notes"
+        },
+        {
+          "anchor": "dates-and-deadlines",
+          "title": "Dates and deadlines"
+        },
+        {
+          "anchor": "view-and-what-would-change-it",
+          "title": "View and what would change it"
+        },
+        {
+          "anchor": "refer-out",
+          "title": "Refer out"
+        },
+        {
+          "anchor": "next-step",
+          "title": "Next step"
+        },
+        {
+          "anchor": "outcome-and-persistence",
+          "title": "Outcome and persistence"
         }
       ]
     },
@@ -1676,6 +2022,76 @@
         }
       ]
     },
+    "chief/templates/scaffolds/owner-skill.md": {
+      "sha256": "174da546799d559bf111e3bdac89c3fa8d947785c11a0899e194d4594f02b03f",
+      "headings": [
+        {
+          "anchor": "skill-name",
+          "title": "{Skill name}"
+        },
+        {
+          "anchor": "when-to-use",
+          "title": "When to use"
+        },
+        {
+          "anchor": "what-you-need-first",
+          "title": "What you need first"
+        },
+        {
+          "anchor": "steps",
+          "title": "Steps"
+        },
+        {
+          "anchor": "check-before-calling-it-done",
+          "title": "Check before calling it done"
+        },
+        {
+          "anchor": "never",
+          "title": "Never"
+        },
+        {
+          "anchor": "when-to-stop-and-ask",
+          "title": "When to stop and ask"
+        },
+        {
+          "anchor": "example",
+          "title": "Example"
+        },
+        {
+          "anchor": "history",
+          "title": "History"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/practice-profile.md": {
+      "sha256": "722ffc9e822f6aa7ead8750fd010ca6aff20d96c2b2fa06f78aed9d982ba632d",
+      "headings": [
+        {
+          "anchor": "practice-profile",
+          "title": "Practice profile"
+        },
+        {
+          "anchor": "what-i-do",
+          "title": "What I do"
+        },
+        {
+          "anchor": "what-i-do-not-do",
+          "title": "What I do not do"
+        },
+        {
+          "anchor": "when-i-send-work-to-a-licensed-professional",
+          "title": "When I send work to a licensed professional"
+        },
+        {
+          "anchor": "sources-i-trust",
+          "title": "Sources I trust"
+        },
+        {
+          "anchor": "confidentiality",
+          "title": "Confidentiality"
+        }
+      ]
+    },
     "chief/templates/scaffolds/project-guide-result.md": {
       "sha256": "ca163a6399e2c31d5bbd411b5733ad06a50619e81b281becf6cf387d6d4c1de1",
       "headings": [
@@ -1713,6 +2129,64 @@
         }
       ]
     },
+    "chief/templates/scaffolds/research-result.md": {
+      "sha256": "73fa359fdbf8ed7a1e82f802420aab2e70deb235680a41cfae1f7bc400fb9428",
+      "headings": [
+        {
+          "anchor": "research-question-in-a-few-words",
+          "title": "Research: {Question in a few words}"
+        },
+        {
+          "anchor": "question-as-framed",
+          "title": "Question as framed"
+        },
+        {
+          "anchor": "short-answer",
+          "title": "Short answer"
+        },
+        {
+          "anchor": "findings",
+          "title": "Findings"
+        },
+        {
+          "anchor": "sources-opened",
+          "title": "Sources opened"
+        },
+        {
+          "anchor": "searched-but-not-found",
+          "title": "Searched but not found"
+        },
+        {
+          "anchor": "contradictions",
+          "title": "Contradictions"
+        },
+        {
+          "anchor": "open-questions",
+          "title": "Open questions"
+        },
+        {
+          "anchor": "next-step",
+          "title": "Next step"
+        },
+        {
+          "anchor": "prior-research-compared",
+          "title": "Prior research compared"
+        },
+        {
+          "anchor": "outcome-and-persistence",
+          "title": "Outcome and persistence"
+        }
+      ]
+    },
+    "chief/templates/scaffolds/skills-index.md": {
+      "sha256": "6bad048bc364dc81cfd3269b7439202f07c25f8201919a2c6a4ab4c428442e52",
+      "headings": [
+        {
+          "anchor": "my-skills",
+          "title": "My skills"
+        }
+      ]
+    },
     "chief/templates/scaffolds/team-roster.md": {
       "sha256": "795537e7d192a1faa3592208d7d0b674e34f9f0913b9462184d81752aa16de9e",
       "headings": [
@@ -1727,7 +2201,7 @@
       ]
     },
     "docs/START-HERE.md": {
-      "sha256": "c61b69a787cb70eb32eef5bc756538b6993f8eb079957e18744130d1f51ca187",
+      "sha256": "2eec5308663a0dc4cb7a733cebee42ef935dfdca555ccacd2e4b0fac07ed4ecd",
       "headings": [
         {
           "anchor": "start-here-welcome-to-folder-chief",
@@ -2016,7 +2490,7 @@
       ]
     },
     "docs/product-contract-v1.md": {
-      "sha256": "c6a00f572182cfb713fba19c926864a8cce686345ddaee1adf5e01670aa7873a",
+      "sha256": "2e8ceadbca77a9948097b749e1fdcfa5254a82db37a676f58216da35e453aa79",
       "headings": [
         {
           "anchor": "folder-chief-current-product-contract",
@@ -2111,60 +2585,292 @@
         }
       ]
     },
-    "docs/user-training-video.md": {
-      "sha256": "a71a7dcea8144f9413d6223410f16da983f821dbc0d058d5f9ac187bcff4bf2c",
+    "docs/tutorial/01-what-you-are-talking-to.md": {
+      "sha256": "8f9cfa2285da483cc03c902a6dd93c374ec2978f64f210dd771721f0a5417f1a",
       "headings": [
         {
-          "anchor": "folder-chief-notebooklm-user-training-video-brief",
-          "title": "Folder Chief \u2014 NotebookLM user training video brief"
+          "anchor": "lesson-1-what-you-are-talking-to",
+          "title": "Lesson 1: What you are talking to"
         },
         {
-          "anchor": "producer-instructions-for-lee",
-          "title": "Producer instructions for Lee"
+          "anchor": "three-things-not-one",
+          "title": "Three things, not one"
         },
         {
-          "anchor": "copy-this-into-the-video-steering-prompt",
-          "title": "Copy this into the video steering prompt"
+          "anchor": "it-forgets-everything",
+          "title": "It forgets everything"
         },
         {
-          "anchor": "storyboard-and-suggested-narration",
-          "title": "Storyboard and suggested narration"
+          "anchor": "it-can-be-confidently-wrong",
+          "title": "It can be confidently wrong"
         },
         {
-          "anchor": "1-meet-chief-000035",
-          "title": "1. Meet Chief \u2014 0:00\u20130:35"
+          "anchor": "it-asks-before-acting",
+          "title": "It asks before acting"
         },
         {
-          "anchor": "2-open-it-and-do-useful-work-035125",
-          "title": "2. Open it and do useful work \u2014 0:35\u20131:25"
+          "anchor": "try-it",
+          "title": "Try it"
         },
         {
-          "anchor": "3-three-ready-responsibilities-125235",
-          "title": "3. Three ready responsibilities \u2014 1:25\u20132:35"
+          "anchor": "what-to-notice",
+          "title": "What to notice"
+        }
+      ]
+    },
+    "docs/tutorial/02-asking-well.md": {
+      "sha256": "28f1262f646c843f3a3313ad5c38de06e29ddc908d6f44128fa1b041cb231146",
+      "headings": [
+        {
+          "anchor": "lesson-2-asking-well",
+          "title": "Lesson 2: Asking well"
         },
         {
-          "anchor": "4-teach-a-preference-235320",
-          "title": "4. Teach a preference \u2014 2:35\u20133:20"
+          "anchor": "four-things-to-include",
+          "title": "Four things to include"
         },
         {
-          "anchor": "5-create-your-fourth-employee-320405",
-          "title": "5. Create your fourth employee \u2014 3:20\u20134:05"
+          "anchor": "talk-do-not-search",
+          "title": "Talk, do not search"
         },
         {
-          "anchor": "6-leave-return-inspect-405455",
-          "title": "6. Leave, return, inspect \u2014 4:05\u20134:55"
+          "anchor": "ask-for-its-opinion",
+          "title": "Ask for its opinion"
         },
         {
-          "anchor": "7-keep-ownership-bring-real-work-455535",
-          "title": "7. Keep ownership; bring real work \u2014 4:55\u20135:35"
+          "anchor": "correct-it",
+          "title": "Correct it"
         },
         {
-          "anchor": "final-editorial-check-before-sharing",
-          "title": "Final editorial check before sharing"
+          "anchor": "ask-it-to-ask-you",
+          "title": "Ask it to ask you"
         },
         {
-          "anchor": "product-source-references",
-          "title": "Product source references"
+          "anchor": "try-it",
+          "title": "Try it"
+        },
+        {
+          "anchor": "what-to-notice",
+          "title": "What to notice"
+        }
+      ]
+    },
+    "docs/tutorial/03-trust-and-verify.md": {
+      "sha256": "d1b5c84ae22894a16b5502a2f0355295c5dd90c7c9647b00eedcae53f188aac5",
+      "headings": [
+        {
+          "anchor": "lesson-3-trust-and-verify",
+          "title": "Lesson 3: Trust, and verify"
+        },
+        {
+          "anchor": "why-it-gets-things-wrong",
+          "title": "Why it gets things wrong"
+        },
+        {
+          "anchor": "the-three-labels",
+          "title": "The three labels"
+        },
+        {
+          "anchor": "how-to-check",
+          "title": "How to check"
+        },
+        {
+          "anchor": "when-checking-matters-most",
+          "title": "When checking matters most"
+        },
+        {
+          "anchor": "try-it",
+          "title": "Try it"
+        },
+        {
+          "anchor": "what-to-notice",
+          "title": "What to notice"
+        }
+      ]
+    },
+    "docs/tutorial/04-research.md": {
+      "sha256": "fdcbc53fd4c826f95d840241a39c7d838b3d735470f06e1352845c490909bb3f",
+      "headings": [
+        {
+          "anchor": "lesson-4-research",
+          "title": "Lesson 4: Research"
+        },
+        {
+          "anchor": "what-chief-does-when-you-ask-it-to-research",
+          "title": "What Chief does when you ask it to research"
+        },
+        {
+          "anchor": "turn-on-web-reading",
+          "title": "Turn on web reading"
+        },
+        {
+          "anchor": "asking-a-research-question-well",
+          "title": "Asking a research question well"
+        },
+        {
+          "anchor": "building-on-earlier-research",
+          "title": "Building on earlier research"
+        },
+        {
+          "anchor": "keep-your-own-source-list",
+          "title": "Keep your own source list"
+        },
+        {
+          "anchor": "try-it",
+          "title": "Try it"
+        },
+        {
+          "anchor": "what-to-notice",
+          "title": "What to notice"
+        }
+      ]
+    },
+    "docs/tutorial/05-your-advisor.md": {
+      "sha256": "e56bdfabe7503951b96176edfcce6410c6b2d184a4b8f17134b36bd7d592416e",
+      "headings": [
+        {
+          "anchor": "lesson-5-your-advisor",
+          "title": "Lesson 5: Your advisor"
+        },
+        {
+          "anchor": "start-with-your-practice-profile",
+          "title": "Start with your practice profile"
+        },
+        {
+          "anchor": "what-good-advice-from-chief-looks-like",
+          "title": "What good advice from Chief looks like"
+        },
+        {
+          "anchor": "document-review",
+          "title": "Document review"
+        },
+        {
+          "anchor": "domain-packs",
+          "title": "Domain packs"
+        },
+        {
+          "anchor": "try-it",
+          "title": "Try it"
+        },
+        {
+          "anchor": "what-to-notice",
+          "title": "What to notice"
+        }
+      ]
+    },
+    "docs/tutorial/06-teach-and-build-skills.md": {
+      "sha256": "784ece3ae1ea42bae80e79adc2d8cf2acd3ce103e3ca541c20aeda3ed10ddac3",
+      "headings": [
+        {
+          "anchor": "lesson-6-teach-it-once-practices-and-skills",
+          "title": "Lesson 6: Teach it once: practices and skills"
+        },
+        {
+          "anchor": "four-ways-to-change-what-chief-does",
+          "title": "Four ways to change what Chief does"
+        },
+        {
+          "anchor": "what-a-skill-is",
+          "title": "What a skill is"
+        },
+        {
+          "anchor": "build-your-first-skill",
+          "title": "Build your first skill"
+        },
+        {
+          "anchor": "keep-it-sharp",
+          "title": "Keep it sharp"
+        },
+        {
+          "anchor": "what-makes-a-good-skill",
+          "title": "What makes a good skill"
+        },
+        {
+          "anchor": "try-it",
+          "title": "Try it"
+        },
+        {
+          "anchor": "what-to-notice",
+          "title": "What to notice"
+        }
+      ]
+    },
+    "docs/tutorial/07-privacy-and-good-habits.md": {
+      "sha256": "adf6f9a9077d2e2410ff3195180d9b3ffbe6085e1698a0ac888519c9955f1009",
+      "headings": [
+        {
+          "anchor": "lesson-7-privacy-and-good-habits",
+          "title": "Lesson 7: Privacy and good habits"
+        },
+        {
+          "anchor": "what-stays-here-and-what-leaves",
+          "title": "What stays here and what leaves"
+        },
+        {
+          "anchor": "working-with-other-peoples-information",
+          "title": "Working with other people's information"
+        },
+        {
+          "anchor": "passwords-and-keys",
+          "title": "Passwords and keys"
+        },
+        {
+          "anchor": "permission-prompts",
+          "title": "Permission prompts"
+        },
+        {
+          "anchor": "back-up-the-folder",
+          "title": "Back up the folder"
+        },
+        {
+          "anchor": "habits-worth-keeping",
+          "title": "Habits worth keeping"
+        },
+        {
+          "anchor": "try-it",
+          "title": "Try it"
+        },
+        {
+          "anchor": "where-to-go-next",
+          "title": "Where to go next"
+        }
+      ]
+    },
+    "docs/tutorial/README.md": {
+      "sha256": "a1d799f4ab5c6debfba576fa607a11ba5f19cf0ead861a9e43730d08c115337b",
+      "headings": [
+        {
+          "anchor": "learn-ai-by-using-it-a-hands-on-tutorial",
+          "title": "Learn AI by using it: a hands-on tutorial"
+        },
+        {
+          "anchor": "the-better-way-let-chief-teach-you",
+          "title": "The better way: let Chief teach you"
+        },
+        {
+          "anchor": "how-to-do-a-lesson",
+          "title": "How to do a lesson"
+        },
+        {
+          "anchor": "the-lessons",
+          "title": "The lessons"
+        },
+        {
+          "anchor": "the-one-idea-to-keep",
+          "title": "The one idea to keep"
+        }
+      ]
+    },
+    "docs/user-training-video.md": {
+      "sha256": "bba0d52e203da075804486515428929d23668c66cf73e768ec57320ffb32099f",
+      "headings": [
+        {
+          "anchor": "folder-chief-training-videos",
+          "title": "Folder Chief training videos"
+        },
+        {
+          "anchor": "before-you-begin",
+          "title": "Before you begin"
         }
       ]
     },
